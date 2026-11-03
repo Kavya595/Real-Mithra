@@ -198,11 +198,12 @@ export default function AboutPage({ onOpenFormModal }) {
             </div>
 
             <div className="lg:col-span-6 space-y-5">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-blue-700 bg-white px-3 py-1 rounded-full border border-brand-blue-200">
-                3+ Years of Experience & Quality
-              </span>
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-blue-200 text-brand-blue-700 text-xs font-bold uppercase tracking-wider shadow-sm">
+                <Sparkles className="w-3.5 h-3.5 text-brand-green-500" />
+                About Us
+              </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
-                Building Real Relationships, Creating Lifelong Value
+                About Us: Building Real Relationships, Creating Lifelong Value
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 Founded with a mission to bring unmatched legal transparency to the township and plotting industry, <strong>Real Mithra Townships</strong> has grown into a leading name trusted by doctors, corporate executives, entrepreneurs, and NRI families.

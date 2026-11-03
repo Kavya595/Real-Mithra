@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { 
   ShieldCheck, 
@@ -19,6 +19,29 @@ import { companyInfo, projectsList, testimonials } from '../data/projectsData';
 import ContactSection from '../components/ContactSection';
 
 export default function HomePage({ onOpenFormModal }) {
+  // Typewriter animation for Hero Main Header (Types once on load, does not repeat)
+  const fullP1 = "Welcome to ";
+  const fullP2 = "Real Mithra";
+  const fullP3 = " Townships";
+  const totalChars = fullP1.length + fullP2.length + fullP3.length;
+
+  const [charIndex, setCharIndex] = useState(0);
+
+  useEffect(() => {
+    if (charIndex < totalChars) {
+      const timer = setTimeout(() => {
+        setCharIndex((prev) => prev + 1);
+      }, 70);
+      return () => clearTimeout(timer);
+    }
+  }, [charIndex, totalChars]);
+
+  const p1Len = fullP1.length;
+  const p2Len = fullP2.length;
+  const p1 = fullP1.slice(0, Math.min(charIndex, p1Len));
+  const p2 = charIndex > p1Len ? fullP2.slice(0, Math.min(charIndex - p1Len, p2Len)) : "";
+  const p3 = charIndex > p1Len + p2Len ? fullP3.slice(0, Math.min(charIndex - p1Len - p2Len, fullP3.length)) : "";
+
   const coreHighlights = [
     {
       icon: ShieldCheck,
@@ -72,12 +95,21 @@ export default function HomePage({ onOpenFormModal }) {
               <span>HMDA & TG RERA Approved • 100% Vastu</span>
             </div>
 
-            {/* Main Headline */}
-            <h1 className="animate-hero-title text-2xl sm:text-3xl font-extrabold leading-tight tracking-tight">
-              <span className="text-white">Welcome to </span>
-              <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">Real Mithra</span>
-              <br />
-              <span className="text-brand-blue-300">Townships</span>
+            {/* Main Headline with Typewriter Animation */}
+            <h1 className="typewriter text-2xl sm:text-3xl font-extrabold leading-tight tracking-tight min-h-[64px] sm:min-h-[76px]">
+              <span className="text-white">{p1}</span>
+              {p2 && (
+                <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">
+                  {p2}
+                </span>
+              )}
+              {charIndex > p1Len + p2Len && <br />}
+              {p3 && (
+                <span className="text-brand-blue-300">
+                  {p3.trimStart()}
+                </span>
+              )}
+              <span className="inline-block w-[2.5px] sm:w-[3px] h-[0.85em] ml-1 bg-brand-green-400 animate-typewriter-cursor align-middle" />
             </h1>
 
             {/* Subheading */}
@@ -143,12 +175,21 @@ export default function HomePage({ onOpenFormModal }) {
               <span>HMDA & TG RERA Approved • 100% Vastu</span>
             </div>
 
-            {/* Main Headline */}
-            <h1 className="animate-hero-title text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-[1.14] tracking-tight drop-shadow-md">
-              <span className="text-white">Welcome to </span>
-              <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">Real Mithra</span>
-              <br />
-              <span className="text-brand-blue-300">Townships</span>
+            {/* Main Headline with Typewriter Animation */}
+            <h1 className="typewriter text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-[1.14] tracking-tight drop-shadow-md min-h-[110px] lg:min-h-[135px] xl:min-h-[148px]">
+              <span className="text-white">{p1}</span>
+              {p2 && (
+                <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">
+                  {p2}
+                </span>
+              )}
+              {charIndex > p1Len + p2Len && <br />}
+              {p3 && (
+                <span className="text-brand-blue-300">
+                  {p3.trimStart()}
+                </span>
+              )}
+              <span className="inline-block w-[3px] sm:w-[4px] h-[0.85em] ml-1.5 bg-brand-green-400 animate-typewriter-cursor align-middle" />
             </h1>
 
             {/* Subheading */}
@@ -201,17 +242,17 @@ export default function HomePage({ onOpenFormModal }) {
       <section className="bg-white border-b border-brand-blue-100 py-10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-3 gap-2.5 sm:gap-6 text-center">
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Years of Experience</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.experienceYears}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Years of Experience</div>
             </div>
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600">{companyInfo.happyCustomers}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Happy Customers</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600 group-hover:text-white transition-colors duration-300">{companyInfo.happyCustomers}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Happy Customers</div>
             </div>
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.completedProjects}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Completed Project</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.completedProjects}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Project</div>
             </div>
           </div>
         </div>
@@ -301,8 +342,8 @@ export default function HomePage({ onOpenFormModal }) {
         </div>
       </section>
 
-      {/* 3. The Real Mithra Story & Background (Building Real Relationships, Creating Lifelong Value) */}
-      <section className="py-16 sm:py-20 bg-brand-blue-50/60 border-y border-brand-blue-100">
+      {/* 3. About Us Section (Building Real Relationships, Creating Lifelong Value) */}
+      <section id="about" className="py-16 sm:py-20 bg-brand-blue-50/60 border-y border-brand-blue-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
@@ -310,7 +351,7 @@ export default function HomePage({ onOpenFormModal }) {
               <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                 <img
                   src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1000&q=80"
-                  alt="Real Mithra Story"
+                  alt="About Real Mithra"
                   className="w-full h-[360px] sm:h-[420px] object-cover"
                 />
               </div>
@@ -327,11 +368,12 @@ export default function HomePage({ onOpenFormModal }) {
             </div>
 
             <div className="lg:col-span-6 space-y-5">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-blue-700 bg-white px-3.5 py-1.5 rounded-full border border-brand-blue-200">
-                3+ Years of Experience & Quality
-              </span>
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-blue-200 text-brand-blue-700 text-xs font-bold uppercase tracking-wider shadow-sm">
+                <Sparkles className="w-3.5 h-3.5 text-brand-green-500" />
+                About Us
+              </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
-                Building Real Relationships, Creating Lifelong Value
+                About Us: Building Real Relationships, Creating Lifelong Value
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 Founded with a mission to bring unmatched legal transparency to the township and plotting industry, <strong>Real Mithra Townships</strong> has grown into a leading name trusted by doctors, corporate executives, entrepreneurs, and NRI families.

@@ -132,14 +132,28 @@ export default function Footer({ onOpenFormModal }) {
 
         {/* Bottom Strip */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-blue-300">
-          <div>
-            © {new Date().getFullYear()} <strong className="text-white">Real Mithra Townships</strong>. All Rights Reserved.
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-center sm:text-left">
+            <span>
+              © {new Date().getFullYear()} <strong className="text-white">Real Mithra Townships</strong>. All Rights Reserved.
+            </span>
+            <span className="hidden sm:inline text-brand-blue-700">|</span>
+            <span>
+              Designed & Developed by{' '}
+              <a
+                href="https://qwikdigitalsolutions.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-brand-green-400 hover:text-brand-green-300 hover:underline transition-colors"
+              >
+                qwikdigital & It solutions
+              </a>
+            </span>
           </div>
 
           <div className="flex items-center gap-4">
             <button
               onClick={scrollToTop}
-              className="flex items-center gap-1.5 text-xs text-brand-green-400 hover:text-brand-green-300 font-bold bg-brand-blue-900/80 px-3.5 py-1.5 rounded-lg border border-brand-blue-800 hover:bg-brand-blue-900 transition-colors"
+              className="flex items-center gap-1.5 text-xs text-brand-green-400 hover:text-brand-green-300 font-bold bg-brand-blue-900/80 px-3.5 py-1.5 rounded-lg border border-brand-blue-800 hover:bg-brand-blue-900 transition-colors cursor-pointer"
             >
               <span>Back to Top</span>
               <ArrowUp className="w-3.5 h-3.5" />

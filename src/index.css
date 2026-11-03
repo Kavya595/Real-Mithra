@@ -113,3 +113,49 @@
   -webkit-text-fill-color: transparent;
   animation: textShimmer 4s ease-in-out infinite;
 }
+
+/* Typewriter Animation & Blinking Cursor */
+@keyframes typewriterCursor {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes typewriter {
+  0% {
+    opacity: 0.95;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes Typewriter {
+  0% {
+    opacity: 0.95;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.95;
+  }
+}
+
+.animate-typewriter-cursor {
+  animation: typewriterCursor 0.75s ease-in-out infinite;
+}
+
+.typewriter,
+.animate-typewriter {
+  animation-name: Typewriter;
+  animation-duration: 1.5s;
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}

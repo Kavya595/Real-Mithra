@@ -36,7 +36,7 @@ export default function Hero({ onOpenFormModal }) {
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
+            <h1 className="typewriter text-3xl sm:text-5xl xl:text-6xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
               Invest in Your Future with{' '}
               <span className="text-brand-green-500 block sm:inline">
                 Real Mithra
@@ -171,17 +171,17 @@ export default function Hero({ onOpenFormModal }) {
         {/* Bottom Key Stats Ribbon */}
         <div className="mt-16 sm:mt-20 pt-8 border-t border-brand-blue-200/60 max-w-5xl mx-auto">
           <div className="grid grid-cols-3 gap-2.5 sm:gap-6 text-center">
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Years of Experience</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-white/80 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.experienceYears}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Years of Experience</div>
             </div>
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600">{companyInfo.happyCustomers}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Happy Customers</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-white/80 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600 group-hover:text-white transition-colors duration-300">{companyInfo.happyCustomers}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Happy Customers</div>
             </div>
-            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.completedProjects}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Completed Project</div>
+            <div className="group p-3.5 sm:p-6 rounded-2xl bg-white/80 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.completedProjects}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Project</div>
             </div>
           </div>
         </div>
