@@ -48,7 +48,7 @@ export default function Hero({ onOpenFormModal }) {
 
             {/* Subheading */}
             <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Premium HMDA & DTCP approved open plots, luxury gated community villas, and high-ROI highway commercial spaces crafted for prosperous living and timeless appreciation.
+              Premium DTCP & HMDA approved gated villa plots crafted for prosperous living and timeless appreciation.
             </p>
 
             {/* Value Highlights */}
@@ -74,7 +74,7 @@ export default function Hero({ onOpenFormModal }) {
                 onClick={onOpenFormModal}
                 className="w-full sm:w-auto bg-brand-green-500 hover:bg-brand-green-600 text-white px-8 py-4 rounded-xl font-bold text-base shadow-lg shadow-brand-green-500/30 hover:shadow-xl hover:shadow-brand-green-500/40 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3 group"
               >
-                <span>Fill the Form (Enquire Now)</span>
+                <span>Enquire Now</span>
                 <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
               </button>
 
@@ -96,13 +96,13 @@ export default function Hero({ onOpenFormModal }) {
               {/* Main Image Card with Glassmorphism */}
               <div className="relative rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
-                  alt="Real Mithra Townships Gated Community"
-                  className="w-full h-[400px] sm:h-[480px] object-cover"
+                  src="/hero-house-family.png"
+                  alt="Real Mithra Townships Venture Layout and Happy Family"
+                  className="w-full h-[400px] sm:h-[480px] object-cover object-top"
                 />
                 
                 {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/20 pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-black/20 pointer-events-none"></div>
 
                 {/* Overlaid Logo Watermark Badge */}
                 <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl shadow-lg border border-brand-blue-100 flex items-center gap-2">
@@ -121,13 +121,19 @@ export default function Hero({ onOpenFormModal }) {
                 <div className="absolute bottom-5 left-5 right-5 text-white">
                   <div className="flex items-center gap-2 mb-1.5">
                     <span className="px-2.5 py-1 bg-brand-green-500 text-white rounded-md text-xs font-bold uppercase tracking-wider">
-                      Flagship Township
+                      Royal Heights Venture Plots
                     </span>
                     <span className="text-xs bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-md text-slate-200">
-                      Hyderabad Growth Corridor
+                      Ibrahimpatnam, R.R. Dist
                     </span>
                   </div>
-                  <h3 className="text-xl font-extrabold text-white">Mithra Royal Palm County</h3>
+                  <h3 className="text-xl font-extrabold text-white">Awaiting Your Dream Home</h3>
+                  <p className="text-xs text-slate-200 flex items-center gap-1 mt-1">
+                    <MapPin className="w-3.5 h-3.5 text-brand-green-400" />
+                    Dandumailaram • HMDA & TG RERA Approved • 100% Vastu
+                  </p>
+                </div>
+              </div>
                   <p className="text-xs text-slate-200 flex items-center gap-1 mt-1">
                     <MapPin className="w-3.5 h-3.5 text-brand-green-400" />
                     Airport Highway • 45 Acres • 100% Vastu Gated Township
@@ -152,8 +158,8 @@ export default function Hero({ onOpenFormModal }) {
                   <Users className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-base font-extrabold text-slate-900">4,500+</div>
-                  <div className="text-[11px] text-slate-500 font-medium">Happy Plot Owners</div>
+                  <div className="text-base font-extrabold text-slate-900">250+</div>
+                  <div className="text-[11px] text-slate-500 font-medium">Happy Customers</div>
                 </div>
               </div>
 
@@ -163,23 +169,19 @@ export default function Hero({ onOpenFormModal }) {
         </div>
 
         {/* Bottom Key Stats Ribbon */}
-        <div className="mt-16 sm:mt-20 pt-8 border-t border-brand-blue-200/60">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Years of Excellence</div>
+        <div className="mt-16 sm:mt-20 pt-8 border-t border-brand-blue-200/60 max-w-5xl mx-auto">
+          <div className="grid grid-cols-3 gap-2.5 sm:gap-6 text-center">
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Years of Experience</div>
             </div>
-            <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl font-extrabold text-brand-green-600">{companyInfo.acresDeveloped}</div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Acres Developed</div>
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600">{companyInfo.happyCustomers}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Happy Customers</div>
             </div>
-            <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl font-extrabold text-brand-blue-700">{companyInfo.happyFamilies}</div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Satisfied Customers</div>
-            </div>
-            <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-              <div className="text-2xl sm:text-4xl font-extrabold text-brand-green-600">{companyInfo.completedProjects}</div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Completed Townships</div>
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.completedProjects}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 mt-1 sm:mt-2">Completed Project</div>
             </div>
           </div>
         </div>

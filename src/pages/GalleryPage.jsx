@@ -14,7 +14,7 @@ export default function GalleryPage({ onOpenFormModal }) {
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedImage, setSelectedImage] = useState(null);
 
-  const categories = ['All', 'Township Layouts', 'Villa Designs', 'Clubhouse', 'Amenities'];
+  const categories = ['All', 'Dream City', 'Royal Heights'];
 
   const filteredImages = activeCategory === 'All'
     ? galleryImages
@@ -48,10 +48,10 @@ export default function GalleryPage({ onOpenFormModal }) {
             Visual Showcase
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Township & Architecture <span className="text-brand-green-500">Gallery</span>
+            Township & Villa Layout <span className="text-brand-green-500">Gallery</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-            Take a visual tour of our grand entrance arches, master-planned layouts, luxury duplex villas, landscaped gardens, and thriving township infrastructure.
+            Take a visual tour of our grand entrance arches, master-planned villa layouts, avenue plantations, landscaped parks, and thriving township infrastructure.
           </p>
 
           {/* Filter Categories */}

@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
-  Phone, 
-  Mail, 
   MapPin, 
   ArrowUp, 
   ShieldCheck, 
@@ -25,20 +23,16 @@ export default function Footer({ onOpenFormModal }) {
           
           {/* Brand Info */}
           <div className="lg:col-span-4 space-y-4">
-            <Link to="/" className="inline-flex items-center gap-3 bg-white p-2 rounded-2xl shadow-md border border-brand-blue-300">
+            <Link to="/" className="inline-flex items-center rounded-2xl shadow-md border border-white/20 hover:scale-105 transition-transform overflow-hidden" aria-label="Real Mithra Townships Home">
               <img 
                 src="/logo.jpg" 
                 alt="Real Mithra Town Ships" 
-                className="h-10 sm:h-12 w-auto object-contain rounded-lg"
+                className="h-12 sm:h-16 w-auto object-cover rounded-2xl"
               />
-              <div className="pr-2">
-                <span className="block font-black text-lg text-brand-green-600 leading-none">REAL MITHRA</span>
-                <span className="block text-[10px] font-bold text-brand-blue-800 tracking-wider">TOWN SHIPS</span>
-              </div>
             </Link>
 
             <p className="text-xs sm:text-sm text-brand-blue-200 leading-relaxed pr-4">
-              Real Mithra Townships is committed to delivering world-class residential gated communities, HMDA & DTCP plots, and luxury farm villas with 100% clear titles, modern engineering, and exceptional lifestyle value.
+              Real Mithra Townships is committed to delivering world-class residential gated communities, DTCP & HMDA approved villa plots, and luxury townships with 100% clear titles, modern engineering, and exceptional lifestyle value.
             </p>
 
             <div className="pt-1">
@@ -92,7 +86,7 @@ export default function Footer({ onOpenFormModal }) {
                   className="text-brand-green-400 hover:text-brand-green-300 font-bold flex items-center gap-1.5"
                 >
                   <FileText className="w-3.5 h-3.5 text-brand-green-500" />
-                  Fill the Form
+                  Get In Touch
                 </button>
               </li>
             </ul>
@@ -131,28 +125,6 @@ export default function Footer({ onOpenFormModal }) {
                 <MapPin className="w-4 h-4 text-brand-green-400 flex-shrink-0 mt-0.5" />
                 <span>{companyInfo.address}</span>
               </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
-                <a href={`tel:${companyInfo.phone}`} className="hover:text-white font-bold text-white">
-                  {companyInfo.phone}
-                </a>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
-                <a href={`mailto:${companyInfo.email}`} className="hover:text-white">
-                  {companyInfo.email}
-                </a>
-              </div>
-            </div>
-
-            <div className="pt-2">
-              <button
-                type="button"
-                onClick={() => onOpenFormModal()}
-                className="w-full bg-brand-green-500 hover:bg-brand-green-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs shadow-md transition-all flex items-center justify-center gap-2"
-              >
-                <span>Fill the Form (Request Site Visit)</span>
-              </button>
             </div>
           </div>
 

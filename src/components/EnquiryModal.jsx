@@ -7,7 +7,7 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
     name: '',
     phone: '',
     email: '',
-    project: defaultProject || 'Mithra Royal Palm County',
+    project: defaultProject || 'Dream City',
     requirements: ''
   });
 
@@ -148,7 +148,7 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
                 </label>
                 <textarea
                   rows="2"
-                  placeholder="e.g. 200 Sq Yd East plot / 3BHK Villa..."
+                  placeholder="e.g. 165 / 200 / 300 Sq Yd East or North facing villa plot..."
                   value={formData.requirements}
                   onChange={(e) => setFormData({ ...formData, requirements: e.target.value })}
                   className="w-full px-4 py-2.5 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-green-500 bg-slate-50/50"

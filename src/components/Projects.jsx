@@ -8,19 +8,18 @@ import {
   Tag, 
   Layers, 
   Maximize2,
-  FileCheck
+  FileCheck,
+  Sparkles
 } from 'lucide-react';
 import { projectsList } from '../data/projectsData';
 
 export default function Projects({ onOpenFormModal }) {
-  const [selectedCategory, setSelectedCategory] = useState('All');
+  const [selectedCategory, setSelectedCategory] = useState('On Going Projects');
   const [activeProjectModal, setActiveProjectModal] = useState(null);
 
-  const categories = ['All', 'Plots & Villas', 'Eco Plots', 'Commercial & Plots', 'Luxury Villas'];
+  const categories = ['On Going Projects', 'Completed Projects'];
 
-  const filteredProjects = selectedCategory === 'All' 
-    ? projectsList 
-    : projectsList.filter(p => p.category === selectedCategory);
+  const filteredProjects = projectsList.filter(p => p.category === selectedCategory);
 
   const handleDownloadBrochure = (projectName) => {
     alert(`Downloading ${projectName} Official Master Plan & E-Brochure... (PDF)`);
@@ -34,13 +33,13 @@ export default function Projects({ onOpenFormModal }) {
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-brand-blue-200 text-brand-blue-700 text-xs font-bold uppercase tracking-wider mb-3">
             <span className="w-2 h-2 rounded-full bg-brand-green-500"></span>
-            Prime Township Portfolios
+            Prime Villa Plot Portfolios
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Our Landmark <span className="text-brand-green-500">Township</span> Projects
+            Our Landmark <span className="text-brand-green-500">Villa Plot</span> Projects
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600">
-            Explore meticulously planned residential, villa, and commercial township ventures with guaranteed legal clearance, rapid infrastructure execution, and immense appreciation potential.
+            Explore meticulously planned gated villa layouts with guaranteed legal clearance, rapid infrastructure execution, and immense appreciation potential.
           </p>
 
           {/* Filter Categories */}
@@ -62,18 +61,19 @@ export default function Projects({ onOpenFormModal }) {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        {filteredProjects.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8 lg:gap-10">
           {filteredProjects.map((project) => (
             <div
               key={project.id}
               className="bg-white rounded-3xl overflow-hidden border border-brand-blue-200/80 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col group"
             >
               {/* Project Image Container */}
-              <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-100">
+              <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-900">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
                 
                 {/* Top Badges */}
@@ -81,15 +81,6 @@ export default function Projects({ onOpenFormModal }) {
                   <span className="px-3 py-1 bg-brand-green-500 text-white text-xs font-bold rounded-lg shadow-sm">
                     {project.badge}
                   </span>
-                  <span className="px-3 py-1 bg-white/95 backdrop-blur-md text-brand-blue-800 text-xs font-bold rounded-lg shadow-sm">
-                    {project.approval}
-                  </span>
-                </div>
-
-                {/* Status Tag */}
-                <div className="absolute bottom-4 right-4 bg-slate-950/80 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 font-medium">
-                  <FileCheck className="w-3.5 h-3.5 text-brand-green-400" />
-                  <span>{project.status}</span>
                 </div>
               </div>
 
@@ -168,6 +159,23 @@ export default function Projects({ onOpenFormModal }) {
             </div>
           ))}
         </div>
+        ) : (
+          <div className="text-center py-16 px-6 bg-white rounded-3xl border border-brand-blue-100 max-w-lg mx-auto shadow-sm">
+            <Sparkles className="w-10 h-10 text-brand-green-500 mx-auto mb-3" />
+            <h3 className="text-xl font-extrabold text-slate-900">Both Projects are Currently Ongoing</h3>
+            <p className="text-sm text-slate-600 mt-2 mb-6">
+              Both Dream City and Royal Heights are active, fast-growing gated layouts with villa plots open for spot registration.
+            </p>
+            <button
+              type="button"
+              onClick={() => setSelectedCategory('On Going Projects')}
+              className="px-6 py-3 bg-brand-green-500 hover:bg-brand-green-600 text-white font-extrabold text-sm rounded-xl shadow-md transition-all inline-flex items-center gap-2 cursor-pointer"
+            >
+              <span>View On Going Projects (2)</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        )}
 
         {/* Bottom Banner Call to Action */}
         <div className="mt-16 bg-gradient-to-r from-brand-blue-700 via-brand-blue-600 to-brand-blue-800 rounded-3xl p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">

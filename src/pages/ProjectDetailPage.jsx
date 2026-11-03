@@ -9,7 +9,6 @@ import {
   Calendar, 
   Compass, 
   Download, 
-  PhoneCall, 
   Sparkles,
   Send,
   Building2,
@@ -132,11 +131,11 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
             
             {/* Image Gallery Showcase */}
             <div className="bg-white rounded-3xl p-4 sm:p-6 border border-brand-blue-100 shadow-md">
-              <div className="relative h-80 sm:h-[450px] rounded-2xl overflow-hidden bg-slate-100 mb-4">
+              <div className="relative h-80 sm:h-[480px] rounded-2xl overflow-hidden bg-slate-950 mb-4 flex items-center justify-center">
                 <img
                   src={activeImage}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-all duration-300"
+                  className="w-full h-full object-contain transition-all duration-300"
                 />
                 <div className="absolute top-4 left-4 bg-slate-950/70 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5 text-brand-green-400" />
@@ -145,7 +144,7 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
               </div>
 
               {/* Thumbnails */}
-              <div className="grid grid-cols-4 gap-3">
+              <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 sm:gap-3">
                 {project.gallery.map((thumb, idx) => (
                   <button
                     key={idx}
@@ -307,7 +306,7 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. +91 98765 43210"
+                      placeholder="Enter your 10-digit mobile number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full px-3.5 py-2.5 text-xs sm:text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-green-500 bg-slate-50/50"
@@ -364,23 +363,6 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
                   </div>
                 </form>
               )}
-            </div>
-
-            {/* Quick Hotline Card */}
-            <div className="p-5 rounded-2xl bg-brand-blue-700 text-white shadow-lg space-y-3">
-              <h4 className="text-sm font-extrabold flex items-center gap-2">
-                <PhoneCall className="w-4 h-4 text-brand-green-400" />
-                Direct Project Helpdesk
-              </h4>
-              <p className="text-xs text-brand-blue-100">
-                Call our project desk directly for spot plot allocations and free family site visit pickups:
-              </p>
-              <a
-                href={`tel:${companyInfo.phone}`}
-                className="block text-lg font-black text-brand-green-300 hover:underline"
-              >
-                {companyInfo.phone}
-              </a>
             </div>
 
           </div>

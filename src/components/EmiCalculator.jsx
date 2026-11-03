@@ -33,10 +33,10 @@ export default function EmiCalculator({ onOpenFormModal }) {
             Financial Planning
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Plot & Villa <span className="text-brand-green-500">EMI Calculator</span>
+            Villa Plot <span className="text-brand-green-500">EMI Calculator</span>
           </h2>
           <p className="mt-3 text-base text-slate-600">
-            Calculate your monthly investments and check bank loan eligibility. Real Mithra provides pre-approved home loan support with top banks up to 80%.
+            Calculate your monthly investments and check bank loan eligibility for your villa plot. Real Mithra provides pre-approved loan support with top banks up to 80%.
           </p>
         </div>
 

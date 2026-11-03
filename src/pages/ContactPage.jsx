@@ -24,7 +24,7 @@ export default function ContactPage({ onOpenFormModal }) {
       </section>
 
       {/* Main Contact Section (with duplicate header removed) */}
-      <ContactSection selectedProject="Mithra Royal Palm County" hideHeader={true} />
+      <ContactSection selectedProject="Dream City" hideHeader={true} />
 
     </div>
   );

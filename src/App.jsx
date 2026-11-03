@@ -16,7 +16,7 @@ import ContactPage from './pages/ContactPage';
 
 export default function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [modalProject, setModalProject] = useState('Mithra Royal Palm County');
+  const [modalProject, setModalProject] = useState('Dream City');
 
   const handleOpenModal = (projectName) => {
     if (projectName && typeof projectName === 'string') {
@@ -32,7 +32,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen bg-brand-blue-50 text-slate-800 flex flex-col relative selection:bg-brand-green-500 selection:text-white">
+      <div className="min-h-screen bg-brand-blue-200 text-slate-800 flex flex-col relative selection:bg-brand-green-500 selection:text-white">
         
         {/* Navigation Bar */}
         <Navbar onOpenFormModal={() => handleOpenModal('Navbar General Inquiry')} />

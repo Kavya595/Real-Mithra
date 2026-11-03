@@ -141,7 +141,7 @@ export default function AboutPage({ onOpenFormModal }) {
                 </h3>
 
                 <p className="text-sm sm:text-base text-emerald-50 leading-relaxed">
-                  "Our mission is to empower families and visionary investors by providing accessible, verified, and legally flawless plots and luxury villas. We commit to delivering DTCP & HMDA approved townships ahead of schedule, with superior BT roads, underground cabling, and zero hidden costs."
+                  "Our mission is to empower families and visionary investors by providing accessible, verified, and legally flawless gated villa plots. We commit to delivering DTCP & HMDA approved townships ahead of schedule, with superior 33' CC & BT roads, underground drainage, and zero hidden costs."
                 </p>
 
                 <div className="mt-6 pt-6 border-t border-white/20 space-y-2.5">
@@ -191,15 +191,15 @@ export default function AboutPage({ onOpenFormModal }) {
                   <Users className="w-6 h-6" />
                 </div>
                 <div>
-                  <div className="text-lg font-extrabold text-slate-900">4,500+</div>
-                  <div className="text-xs text-slate-500 font-medium">Satisfied Land Owners</div>
+                  <div className="text-lg font-extrabold text-slate-900">250+</div>
+                  <div className="text-xs text-slate-500 font-medium">Happy Customers</div>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-6 space-y-5">
               <span className="text-xs font-bold uppercase tracking-wider text-brand-blue-700 bg-white px-3 py-1 rounded-full border border-brand-blue-200">
-                14+ Years of Trust & Quality
+                3+ Years of Experience & Quality
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
                 Building Real Relationships, Creating Lifelong Value

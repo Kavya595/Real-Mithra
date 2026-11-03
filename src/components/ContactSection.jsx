@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import { 
-  Phone, 
-  Mail, 
   MapPin, 
   Clock, 
   Send, 
@@ -19,10 +17,9 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
     name: '',
     phone: '',
     email: '',
-    project: selectedProject || 'Mithra Royal Palm County',
+    project: selectedProject || 'Dream City',
     budget: '₹ 25 Lakhs - ₹ 50 Lakhs',
     visitDate: '',
-    pickupRequired: 'Yes, please provide free site pickup',
     message: ''
   });
 
@@ -50,10 +47,9 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
       name: '',
       phone: '',
       email: '',
-      project: 'Mithra Royal Palm County',
+      project: 'Dream City',
       budget: '₹ 25 Lakhs - ₹ 50 Lakhs',
       visitDate: '',
-      pickupRequired: 'Yes, please provide free site pickup',
       message: ''
     });
   };
@@ -66,14 +62,14 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
         {!hideHeader && (
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-brand-blue-200 text-brand-blue-700 text-xs font-bold uppercase tracking-wider mb-3">
-              <Mail className="w-3.5 h-3.5 text-brand-green-500" />
+              <Sparkles className="w-3.5 h-3.5 text-brand-green-500" />
               Connect With Real Mithra
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
               Schedule a Site Visit & <span className="text-brand-green-500">Fill the Form</span>
             </h2>
             <p className="mt-3 text-base text-slate-600">
-              Take the first step towards owning your high-value plot or luxury villa. Our property managers will guide you through transparent site inspections and legal documentation.
+              Take the first step towards owning your high-value gated villa plot. Our property managers will guide you through transparent site inspections and legal documentation.
             </p>
           </div>
         )}
@@ -105,30 +101,10 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Phone className="w-5 h-5 text-brand-green-500 flex-shrink-0 mt-0.5" />
-                  <div>
-                    <strong className="block text-slate-900 font-bold mb-0.5">Direct Enquiries:</strong>
-                    <div className="space-y-0.5">
-                      <a href={`tel:${companyInfo.phone}`} className="block hover:text-brand-blue-600 font-semibold">{companyInfo.phone}</a>
-                      <a href={`tel:${companyInfo.altPhone}`} className="block hover:text-brand-blue-600 font-semibold">{companyInfo.altPhone}</a>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Mail className="w-5 h-5 text-brand-blue-600 flex-shrink-0 mt-0.5" />
-                  <div>
-                    <strong className="block text-slate-900 font-bold mb-0.5">Email Support:</strong>
-                    <a href={`mailto:${companyInfo.email}`} className="block hover:text-brand-blue-600">{companyInfo.email}</a>
-                    <a href={`mailto:${companyInfo.salesEmail}`} className="block hover:text-brand-blue-600">{companyInfo.salesEmail}</a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
                   <Clock className="w-5 h-5 text-brand-green-500 flex-shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-slate-900 font-bold mb-0.5">Office & Site Visiting Hours:</strong>
-                    <span>Monday - Sunday: 9:00 AM - 7:30 PM (Free Site Pickups available on all days)</span>
+                    <span>Monday - Sunday: 9:00 AM - 7:30 PM (Site Visits available on all days)</span>
                   </div>
                 </div>
               </div>
@@ -151,7 +127,7 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
               <ul className="text-xs space-y-2 text-brand-blue-100">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
-                  <span>Free doorstep AC car pickup & drop for your entire family</span>
+                  <span>Comprehensive guided site tour & layout inspection</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
@@ -183,7 +159,6 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                     <div><strong>Project:</strong> {formData.project}</div>
                     <div><strong>Budget:</strong> {formData.budget}</div>
                     {formData.visitDate && <div><strong>Preferred Visit:</strong> {formData.visitDate}</div>}
-                    <div><strong>Site Pickup:</strong> {formData.pickupRequired}</div>
                   </div>
                   <div className="pt-4">
                     <button
@@ -231,7 +206,7 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                         type="tel"
                         name="phone"
                         required
-                        placeholder="e.g. +91 98765 43210"
+                        placeholder="Enter your 10-digit mobile number"
                         value={formData.phone}
                         onChange={handleChange}
                         className="w-full px-4 py-3 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-green-500 focus:border-brand-green-500 bg-slate-50/50"
@@ -303,37 +278,6 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                         onChange={handleChange}
                         className="w-full px-4 py-2.5 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-green-500 focus:border-brand-green-500 bg-slate-50/50"
                       />
-                    </div>
-                  </div>
-
-                  {/* Free Pickup Preference */}
-                  <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                      Complimentary Doorstep Pickup?
-                    </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      <label className="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50/60 cursor-pointer hover:bg-brand-blue-50 text-xs font-medium">
-                        <input
-                          type="radio"
-                          name="pickupRequired"
-                          value="Yes, please provide free site pickup"
-                          checked={formData.pickupRequired === 'Yes, please provide free site pickup'}
-                          onChange={handleChange}
-                          className="accent-brand-green-500"
-                        />
-                        <span>Yes, Free AC Pickup Needed</span>
-                      </label>
-                      <label className="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50/60 cursor-pointer hover:bg-brand-blue-50 text-xs font-medium">
-                        <input
-                          type="radio"
-                          name="pickupRequired"
-                          value="No, I will drive directly to site"
-                          checked={formData.pickupRequired === 'No, I will drive directly to site'}
-                          onChange={handleChange}
-                          className="accent-brand-green-500"
-                        />
-                        <span>No, I will drive directly</span>
-                      </label>
                     </div>
                   </div>
 

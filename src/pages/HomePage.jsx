@@ -16,6 +16,7 @@ import {
   Users
 } from 'lucide-react';
 import { companyInfo, projectsList, testimonials } from '../data/projectsData';
+import ContactSection from '../components/ContactSection';
 
 export default function HomePage({ onOpenFormModal }) {
   const coreHighlights = [
@@ -42,143 +43,177 @@ export default function HomePage({ onOpenFormModal }) {
   ];
 
   return (
-    <div className="pt-24 sm:pt-28 pb-16">
+    <div className="pb-16">
       
-      {/* 1. Hero Highlights Section */}
-      <section className="relative pt-12 pb-20 lg:pb-24 overflow-hidden bg-gradient-to-b from-brand-blue-100/70 via-brand-blue-50 to-white">
-        <div className="absolute inset-0 pointer-events-none opacity-[0.06] bg-[radial-gradient(#02629b_1px,transparent_1px)] [background-size:24px_24px]"></div>
+      {/* 1. Full Viewport Hero Section (Total Hero Section) */}
+      <section className="relative w-full lg:h-screen lg:min-h-[600px] flex items-center overflow-hidden border-b border-brand-blue-100 shadow-sm bg-gradient-to-b from-brand-blue-950 via-slate-900 to-slate-950 lg:bg-none">
         
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        {/* Desktop Full-Screen Background Image (Desktop only) */}
+        <div className="hidden lg:block absolute inset-0 z-0">
+          <img
+            src="/hero-house-family-bg.jpg"
+            alt="Real Mithra Townships Modern Luxury Villa & Happy Family"
+            className="w-full h-full object-cover object-[center_35%] lg:object-[right_center]"
+          />
+          {/* Directional gradient overlay to ensure text is crisp & readable while keeping the house and family completely clear */}
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-950/65 to-transparent lg:w-3/5"></div>
+        </div>
+
+        {/* Hero Content Container */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 lg:pt-28 pb-10 lg:pb-16 relative z-10 w-full flex flex-col justify-center">
+          
+          {/* Mobile Layout (Clean Stacked View: Headline on Top, Full Photo Below with No Cutoff) */}
+          <div className="lg:hidden flex flex-col space-y-4 pt-1">
             
-            {/* Left Highlights */}
-            <div className="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left">
-              
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-blue-200/80 shadow-sm text-brand-blue-700 text-xs sm:text-sm font-semibold">
-                <span className="flex h-2 w-2 rounded-full bg-brand-green-500 animate-ping"></span>
-                <Sparkles className="w-4 h-4 text-brand-green-500" />
-                <span>Premier Real Estate & Gated Township Developers</span>
-              </div>
-
-              <h1 className="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
-                Welcome to{' '}
-                <span className="text-brand-green-500">Real Mithra</span>{' '}
-                <span className="text-brand-blue-600">Townships</span>
-              </h1>
-
-              <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Discover Hyderabad's finest gated residential plots, luxury farm villas, and commercial spaces. Crafted with unmatched engineering, clear titles, and lush green environments.
-              </p>
-
-              {/* Quick Highlight Pills */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-left max-w-xl mx-auto lg:mx-0">
-                <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-brand-blue-100 shadow-sm">
-                  <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-slate-700">100% Clear Title</span>
-                </div>
-                <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-brand-blue-100 shadow-sm">
-                  <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-slate-700">100% Vastu Aligned</span>
-                </div>
-                <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-brand-blue-100 shadow-sm col-span-2 sm:col-span-1">
-                  <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-slate-700">Spot Registration</span>
-                </div>
-              </div>
-
-              {/* Main CTAs */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                <button
-                  type="button"
-                  onClick={() => onOpenFormModal('Home Hero Inquiry')}
-                  className="w-full sm:w-auto bg-brand-green-500 hover:bg-brand-green-600 text-white px-8 py-4 rounded-xl font-bold text-base shadow-lg shadow-brand-green-500/30 hover:shadow-xl hover:shadow-brand-green-500/40 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3 group"
-                >
-                  <span>Fill the Form (Enquire Now)</span>
-                  <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
-                </button>
-
-                <Link
-                  to="/projects"
-                  className="w-full sm:w-auto bg-white hover:bg-brand-blue-50 text-brand-blue-700 border-2 border-brand-blue-200 px-7 py-3.5 rounded-xl font-bold text-base shadow-sm hover:border-brand-blue-400 transition-all flex items-center justify-center gap-2"
-                >
-                  <Building2 className="w-5 h-5 text-brand-blue-600" />
-                  <span>Explore Projects</span>
-                </Link>
-              </div>
-
+            {/* Trust Pill */}
+            <div className="animate-hero-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-brand-blue-200 text-brand-blue-900 text-xs font-bold shadow-md self-start">
+              <span className="flex h-2 w-2 rounded-full bg-brand-green-500 animate-ping"></span>
+              <Sparkles className="w-4 h-4 text-brand-green-500" />
+              <span>HMDA & TG RERA Approved • 100% Vastu</span>
             </div>
 
-            {/* Right Visual Card */}
-            <div className="lg:col-span-5 relative">
-              <div className="relative mx-auto max-w-md lg:max-w-none">
-                <div className="relative rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-white">
-                  <img
-                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
-                    alt="Real Mithra Townships"
-                    className="w-full h-[380px] sm:h-[460px] object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/20 pointer-events-none"></div>
+            {/* Main Headline */}
+            <h1 className="animate-hero-title text-2xl sm:text-3xl font-extrabold leading-tight tracking-tight">
+              <span className="text-white">Welcome to </span>
+              <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">Real Mithra</span>
+              <br />
+              <span className="text-brand-blue-300">Townships</span>
+            </h1>
 
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl shadow-lg border border-brand-blue-100 flex items-center gap-2">
-                    <img 
-                      src="/logo.jpg" 
-                      alt="Logo Badge" 
-                      className="h-7 w-auto object-contain rounded"
-                    />
-                    <div>
-                      <span className="block text-[11px] font-extrabold text-brand-green-600 leading-none">REAL MITHRA</span>
-                      <span className="block text-[9px] font-bold text-brand-blue-700 tracking-wider">TOWN SHIPS</span>
-                    </div>
-                  </div>
+            {/* Subheading */}
+            <p className="animate-hero-sub text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+              Awaiting your dream home with premium gated villa plots, luxury community infrastructure, and clear title bank loan approvals.
+            </p>
 
-                  <div className="absolute bottom-5 left-5 right-5 text-white">
-                    <span className="px-2.5 py-1 bg-brand-green-500 text-white rounded-md text-xs font-bold uppercase tracking-wider inline-block mb-1.5">
-                      Flagship Township
-                    </span>
-                    <h3 className="text-xl font-extrabold text-white">Mithra Royal Palm County</h3>
-                    <p className="text-xs text-slate-200 flex items-center gap-1 mt-1">
-                      <MapPin className="w-3.5 h-3.5 text-brand-green-400" />
-                      Airport Highway • 45 Acres • 100% Vastu Gated Township
-                    </p>
-                  </div>
-                </div>
+            {/* Full Dream Home & Family Photo Card: 100% visible, no cutoffs, no text covering faces */}
+            <div className="animate-hero-image relative rounded-2xl overflow-hidden shadow-2xl border border-white/15 my-1 group bg-slate-900">
+              <img
+                src="/hero-house-family-bg.jpg"
+                alt="Real Mithra Townships Dream Home & Happy Family"
+                className="w-full h-auto object-contain block"
+              />
+              <div className="absolute inset-0 ring-1 ring-inset ring-white/10 rounded-2xl pointer-events-none"></div>
+            </div>
 
-                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-white p-4 rounded-2xl shadow-xl border border-brand-blue-100 flex items-center gap-3">
-                  <div className="w-11 h-11 rounded-xl bg-brand-green-100 flex items-center justify-center text-brand-green-600 font-bold">
-                    <ShieldCheck className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <div className="text-base font-extrabold text-slate-900 leading-tight">HMDA & RERA</div>
-                    <div className="text-xs text-slate-500 font-medium">Clear Title Guaranteed</div>
-                  </div>
-                </div>
+            {/* 3 Value Pillars Badges (After the Image) */}
+            <div className="animate-hero-badges flex flex-wrap items-center gap-2 pt-1">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+                <span>100% Clear Title</span>
               </div>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+                <span>100% Vastu Aligned</span>
+              </div>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+                <span>Spot Registration</span>
+              </div>
+            </div>
+
+            {/* Hero CTA Action Buttons (After the Image) */}
+            <div className="animate-hero-cta flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-1">
+              <button
+                type="button"
+                onClick={() => onOpenFormModal('Hero Enquire Now')}
+                className="bg-brand-green-500 hover:bg-brand-green-600 text-white font-extrabold px-5 py-3 rounded-xl text-xs sm:text-sm shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer"
+              >
+                <span>Enquire Now</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+
+              <Link
+                to="/projects"
+                className="bg-white hover:bg-slate-50 text-brand-blue-900 font-extrabold px-5 py-3 rounded-xl text-xs sm:text-sm shadow-sm border border-brand-blue-200 flex items-center justify-center gap-2 transition-all"
+              >
+                <Building2 className="w-4 h-4 text-brand-blue-600" />
+                <span>Explore Projects</span>
+              </Link>
             </div>
 
           </div>
 
-          {/* Key Numbers Ribbon */}
-          <div className="mt-16 pt-8 border-t border-brand-blue-200/60">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-              <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-                <div className="text-2xl sm:text-4xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
-                <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Years of Trust</div>
+          {/* Desktop Layout (Text on Left, Cinematic Full Background Image on Right) */}
+          <div className="hidden lg:block max-w-3xl text-left space-y-4 sm:space-y-5">
+            
+            {/* Trust Pill */}
+            <div className="animate-hero-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-brand-blue-200 text-brand-blue-900 text-xs sm:text-sm font-bold shadow-md">
+              <span className="flex h-2 w-2 rounded-full bg-brand-green-500 animate-ping"></span>
+              <Sparkles className="w-4 h-4 text-brand-green-500" />
+              <span>HMDA & TG RERA Approved • 100% Vastu</span>
+            </div>
+
+            {/* Main Headline */}
+            <h1 className="animate-hero-title text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-[1.14] tracking-tight drop-shadow-md">
+              <span className="text-white">Welcome to </span>
+              <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">Real Mithra</span>
+              <br />
+              <span className="text-brand-blue-300">Townships</span>
+            </h1>
+
+            {/* Subheading */}
+            <p className="animate-hero-sub text-base sm:text-lg text-slate-100 max-w-xl leading-relaxed drop-shadow">
+              Awaiting your dream home with premium gated villa plots, luxury community infrastructure, and clear title bank loan approvals.
+            </p>
+
+            {/* 3 Value Pillars Badges (100% Clear Title, 100% Vastu Aligned, Spot Registration) */}
+            <div className="animate-hero-badges flex flex-wrap items-center gap-3 pt-1">
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+                <span>100% Clear Title</span>
               </div>
-              <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-                <div className="text-2xl sm:text-4xl font-extrabold text-brand-green-600">{companyInfo.acresDeveloped}</div>
-                <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Acres Developed</div>
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+                <span>100% Vastu Aligned</span>
               </div>
-              <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-                <div className="text-2xl sm:text-4xl font-extrabold text-brand-blue-700">{companyInfo.happyFamilies}</div>
-                <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Happy Families</div>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/80 border border-brand-blue-100 shadow-sm">
-                <div className="text-2xl sm:text-4xl font-extrabold text-brand-green-600">{companyInfo.completedProjects}</div>
-                <div className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Landmark Projects</div>
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+                <span>Spot Registration</span>
               </div>
             </div>
+
+            {/* Hero CTA Action Buttons: Fill the Form & Explore Projects */}
+            <div className="animate-hero-cta flex flex-wrap items-center gap-3.5 pt-2">
+              <button
+                type="button"
+                onClick={() => onOpenFormModal('Hero Enquire Now')}
+                className="bg-brand-green-500 hover:bg-brand-green-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm sm:text-base shadow-lg shadow-brand-green-500/30 hover:shadow-xl hover:shadow-brand-green-500/40 hover:-translate-y-0.5 transition-all flex items-center gap-2 group cursor-pointer"
+              >
+                <span>Enquire Now</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </button>
+
+              <Link
+                to="/projects"
+                className="bg-white hover:bg-slate-50 text-brand-blue-900 font-extrabold px-6 py-3.5 rounded-xl text-sm sm:text-base shadow-md border border-brand-blue-200/80 flex items-center gap-2 transition-all hover:-translate-y-0.5"
+              >
+                <Building2 className="w-4 h-4 text-brand-blue-600" />
+                <span>Explore Projects</span>
+              </Link>
+            </div>
+
           </div>
 
+        </div>
+      </section>
+
+      {/* Key Numbers Ribbon */}
+      <section className="bg-white border-b border-brand-blue-100 py-10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-3 gap-2.5 sm:gap-6 text-center">
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.experienceYears}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Years of Experience</div>
+            </div>
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-green-600">{companyInfo.happyCustomers}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Happy Customers</div>
+            </div>
+            <div className="p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 border border-brand-blue-100 shadow-sm hover:shadow-md transition-shadow">
+              <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700">{companyInfo.completedProjects}</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 mt-1 sm:mt-2">Completed Project</div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -193,7 +228,7 @@ export default function HomePage({ onOpenFormModal }) {
                 Featured Highlights
               </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                Our Signature <span className="text-brand-green-500">Township</span> Ventures
+                Our Signature <span className="text-brand-green-500">Villa Plot</span> Projects
               </h2>
               <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-xl">
                 Explore handpicked master-planned gated layouts with clear titles and prime highway connectivity.
@@ -209,27 +244,24 @@ export default function HomePage({ onOpenFormModal }) {
             </Link>
           </div>
 
-          {/* Cards Grid: Notice NO PRICE DETAILS on the cards! */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Cards Grid: 2 Signature Projects Styled Elegantly */}
+          <div className="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8">
             {projectsList.map((project) => (
               <div
                 key={project.id}
                 className="bg-white rounded-2xl overflow-hidden border border-brand-blue-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative h-48 overflow-hidden bg-slate-100">
+                  <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-900">
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute top-3 left-3">
                       <span className="px-2.5 py-1 bg-brand-green-500 text-white text-[11px] font-bold rounded-md shadow-sm">
                         {project.badge}
                       </span>
-                    </div>
-                    <div className="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[11px] px-2.5 py-1 rounded-md">
-                      {project.approval}
                     </div>
                   </div>
 
@@ -269,7 +301,62 @@ export default function HomePage({ onOpenFormModal }) {
         </div>
       </section>
 
-      {/* 3. Core Advantages & Highlights */}
+      {/* 3. The Real Mithra Story & Background (Building Real Relationships, Creating Lifelong Value) */}
+      <section className="py-16 sm:py-20 bg-brand-blue-50/60 border-y border-brand-blue-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div className="lg:col-span-6 relative">
+              <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                <img
+                  src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1000&q=80"
+                  alt="Real Mithra Story"
+                  className="w-full h-[360px] sm:h-[420px] object-cover"
+                />
+              </div>
+
+              <div className="absolute -bottom-6 -right-4 sm:-right-6 bg-white p-4 rounded-2xl shadow-xl border border-brand-blue-100 flex items-center gap-3">
+                <div className="w-12 h-12 rounded-xl bg-brand-green-100 flex items-center justify-center text-brand-green-600 font-bold">
+                  <Users className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="text-lg font-extrabold text-slate-900">250+</div>
+                  <div className="text-xs text-slate-500 font-medium">Happy Customers</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-blue-700 bg-white px-3.5 py-1.5 rounded-full border border-brand-blue-200">
+                3+ Years of Experience & Quality
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                Building Real Relationships, Creating Lifelong Value
+              </h2>
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Founded with a mission to bring unmatched legal transparency to the township and plotting industry, <strong>Real Mithra Townships</strong> has grown into a leading name trusted by doctors, corporate executives, entrepreneurs, and NRI families.
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                We believe that buying real estate is the most emotional and critical financial milestone in a person's life. That is why our projects are located in government-sanctioned growth corridors where infrastructure and value surge consistently.
+              </p>
+
+              <div className="pt-2">
+                <button
+                  type="button"
+                  onClick={() => onOpenFormModal('Home About Inquiry')}
+                  className="bg-brand-green-500 hover:bg-brand-green-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm shadow-md transition-all inline-flex items-center gap-2"
+                >
+                  <span>Fill the Form to Connect With Us</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Core Advantages & Highlights */}
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
@@ -279,10 +366,10 @@ export default function HomePage({ onOpenFormModal }) {
               The Real Mithra Advantage
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900">
-              Why Investors Highlight <span className="text-brand-green-500">Real Mithra</span>
+              Why Investors Choose <span className="text-brand-green-500">Real Mithra</span>
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-600">
-              Our 4 foundational commitments ensuring your land investment is completely secure, legally vetted, and positioned for maximum capital appreciation.
+              Our 4 foundational commitments ensuring your villa plot investment is completely secure, legally vetted, and positioned for maximum capital appreciation.
             </p>
           </div>
 
@@ -309,18 +396,18 @@ export default function HomePage({ onOpenFormModal }) {
             <div className="space-y-2 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-green-400 text-xs font-bold uppercase">
                 <Users className="w-3.5 h-3.5" />
-                Trusted by 4,500+ Families
+                Trusted by 250+ Happy Customers
               </div>
-              <h3 className="text-2xl sm:text-3xl font-extrabold">Ready to Explore Your Future Home or Plot?</h3>
+              <h3 className="text-2xl sm:text-3xl font-extrabold">Ready to Explore Your Future Villa Plot?</h3>
               <p className="text-xs sm:text-sm text-brand-blue-200 max-w-xl">
-                Get a personalized site tour with complimentary AC cab pickup for your family, detailed revenue record inspection, and expert consultation.
+                Get a personalized guided site tour for your family, detailed revenue record inspection, and expert consultation.
               </p>
             </div>
             
             <div className="flex flex-col sm:flex-row items-center gap-3 flex-shrink-0">
               <button
                 type="button"
-                onClick={() => onOpenFormModal('Site Visit Pickup Request')}
+                onClick={() => onOpenFormModal('Site Visit Request')}
                 className="w-full sm:w-auto bg-brand-green-500 hover:bg-brand-green-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm shadow-md transition-all flex items-center justify-center gap-2"
               >
                 <span>Fill the Form</span>
@@ -338,6 +425,9 @@ export default function HomePage({ onOpenFormModal }) {
 
         </div>
       </section>
+
+      {/* 5. Contact Section directly on Homepage */}
+      <ContactSection />
 
     </div>
   );

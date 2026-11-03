@@ -1,189 +1,112 @@
 export const companyInfo = {
   name: "Real Mithra Townships",
-  tagline: "Crafting Exceptional Living Spaces & Trust Since 2010",
-  phone: "+91 98765 43210",
-  altPhone: "+91 91234 56789",
-  email: "info@realmithratownships.com",
-  salesEmail: "sales@realmithratownships.com",
-  address: "Plot #42, Mithra Towers, 4th Floor, High-Tech City Road, Near Metro Pillar 140, Hyderabad - 500081",
-  reraReg: "P02400004921 / HMDA Approved / DTCP Verified",
-  experienceYears: "14+",
-  completedProjects: "18+",
-  happyFamilies: "4,500+",
-  acresDeveloped: "350+"
+  tagline: "Awaiting Your Dream Home",
+  address: "H.No - 2-1-282 Plot No . 83 Mamatha nagar Road No 7 Nagole - 500068",
+  reraReg: "TG RERA & DTCP Approved / HMDA Certified",
+  experienceYears: "3+",
+  happyCustomers: "250+",
+  completedProjects: "1+",
 };
 
 export const projectsList = [
   {
     id: 1,
-    title: "Mithra Royal Palm County",
-    type: "Gated Township Plots & Luxury Villas",
-    category: "Plots & Villas",
-    badge: "Flagship Township",
-    location: "Near Outer Ring Road & International Airport Corridor",
-    plotSizes: "167 to 500 Sq. Yards",
-    status: "Ready for Construction",
-    approval: "HMDA & RERA Approved",
-    overview: "A prestigious 45-acre master-planned gated mega township featuring lush landscaped avenues, grand clubhouse, underground cabling, and luxury community amenities.",
-    description: "Mithra Royal Palm County is engineered for those who demand elite township infrastructure with serene green surroundings. Located strategically on the fast-growing airport growth corridor, this DTCP and HMDA sanctioned gated development offers instant spot registration, 100% Vastu compliance, and unparalleled lifestyle living.",
-    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
+    title: "Dream City",
+    type: "DTCP & TG RERA Approved Villa Plots",
+    category: "On Going Projects",
+    badge: "Flagship Villa Plots",
+    location: "Nasarlapally (V), Chintapalli (M), Nalgonda Dist. (Hyd - Nagarjunasagar Highway)",
+    plotSizes: "165 to 536 Sq. Yards",
+    status: "Phase I, II & III Open for Registration",
+    approval: "TG RERA & DTCP Approved (Phase I: T.L.P. No. 215/2023/H, Phase II: D.T.L.P. No. 28/2024/DTCP/NLG, Phase III: D.T.L.P. No. 57/2025/DTCP/NLG)",
+    overview: "A master-planned DTCP & TG RERA approved mega gated villa plots layout situated right on the Hyderabad - Nagarjunasagar Highway. Designed 100% as per Vastu with all 33' CC roads, overhead water tank, 10% dedicated park area, grand compound wall with arch, underground drainage, and instant bank loan approval.",
+    description: "Real Mithra Townships proudly presents 'Dream City' — your dream destination for premium villa plot ownership along the booming Hyderabad - Nagarjunasagar Highway. Located at Nasarlapally, Chintapalli, Dream City offers 100% Vastu-aligned residential villa plots with top-tier infrastructure including all 33-foot cement concrete (CC) roads with footpaths and kerbing stones, 10% dedicated park area with children's playground, overhead water tank, street lighting, and underground drainage. With full DTCP and TG RERA approvals across Phases I, II, and III, spot registration, and tie-ups with leading banks for easy loans, Dream City offers unmatched lifestyle and exponential capital appreciation.",
+    image: "/dream-city-card.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80"
+      "/dream-city-card.jpg",
+      "/dream-city-site-1.jpg",
+      "/dream-city-site-2.png",
+      "/dream-city-site-3.jpg",
+      "/dream-city-site-4.png",
+      "/hero-house-family-bg.jpg"
     ],
     specs: {
-      totalArea: "45 Acres",
-      totalUnits: "380 Sanctioned Plots",
-      roadWidths: "60', 50', 40' & 33' Blacktop Roads",
-      facingOptions: "East, West & North Facing Plots",
-      possession: "Immediate Registration & Construction"
+      totalArea: "Mega Township Across 3 Phases",
+      totalUnits: "Sanctioned Villa Plots (Phases I, II & III)",
+      roadWidths: "All 33'-0\" Wide CC Roads with Kerbing Stones",
+      facingOptions: "East, West & North Facing 100% Vastu Plots",
+      possession: "Immediate Spot Registration & Ready for Construction"
     },
     features: [
-      "100% Vastu Compliant Master Layout",
-      "Grand Entrance Arch with 24/7 Security & CCTV",
-      "Underground Drainage (UGD) & Electricity",
-      "25,000 Sq. Ft. Modern Clubhouse with Swimming Pool",
-      "Avenue Plantation with Jogging & Cycling Tracks",
-      "Overhead Water Tank with 24/7 Supply",
-      "Dedicated Children's Play Zone & Gazebo Parks",
-      "Rainwater Harvesting Pits for Ground Water Recharge"
+      "DTCP Approved Layout & TG RERA Registered",
+      "Designed 100% as Per Sacred Vastu Principles",
+      "All 33' Wide Cement Concrete (CC) Roads",
+      "Electricity Network with Street Lighting",
+      "Overhead Water Tank with Reliable Supply",
+      "Compound Wall with Grand Entrance Arch",
+      "Lush Avenue Plantation along All Roads",
+      "Children Park & Landscaped Garden (10% Park Area)",
+      "Underground Drainage System (UGD)",
+      "Foot Path with Durable Kerbing Stones",
+      "100% Clear Title with 30-Year Legal Scrutiny",
+      "Bank Loan Available with Leading Financial Institutions"
     ],
     connectivity: [
-      "5 Mins to 8-Lane Outer Ring Road (ORR)",
-      "15 Mins to Rajiv Gandhi International Airport",
-      "10 Mins to Hardware Park & Aerospace SEZ",
-      "Top International Schools & Multi-Specialty Hospitals in 7 Kms radius"
+      "Direct Frontage on Hyderabad - Nagarjunasagar Highway",
+      "10 Mins Drive to Regional Ring Road (RRR)",
+      "2 Km Drive to Chinthapally Saibaba Temple",
+      "Close to Maisamma Temple & Ayyappa Sannidhanam",
+      "Adjacent to Proposed Mega Solar Park",
+      "25 Mins to Upcoming Future City",
+      "40 Mins to Outer Ring Road (ORR) & TCS",
+      "60 Mins Drive to L.B. Nagar Metro Station"
     ]
   },
   {
     id: 2,
-    title: "Mithra Green Meadows",
-    type: "Eco-Luxury Farm Plots & Weekend Villas",
-    category: "Eco Plots",
-    badge: "Trending Eco Living",
-    location: "Green Highway Expressway, Scenic Hillview Corridor",
-    plotSizes: "300 to 1,200 Sq. Yards",
-    status: "Immediate Registration",
-    approval: "DTCP & LP Number Approved",
-    overview: "Rediscover peace amidst nature with organic fruit orchards, timber plantations, modern resort-style clubhouse, and pollution-free serene living.",
-    description: "Spread over 60 pristine acres, Mithra Green Meadows blends sustainable agriculture with luxury weekend hospitality. Every plot includes pre-planted teak, sandalwood, and organic fruit-bearing trees with automated drip irrigation, club membership, and cottage construction support.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-    gallery: [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1584738766473-61c083514bf4?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80"
-    ],
-    specs: {
-      totalArea: "60 Acres",
-      totalUnits: "210 Farm Plot Units",
-      roadWidths: "40' & 33' Metal & Curb Roads",
-      facingOptions: "All Vastu Orientations",
-      possession: "Spot Registration Available"
-    },
-    features: [
-      "Pre-Planted Malabar Neem & Teak Plantation",
-      "Organic Fruit Orchards (Mango, Guava, Sapota)",
-      "Automated Solar Drip Irrigation Network",
-      "Resort Style Cottages & Swimming Pool",
-      "Camping Grounds, Barbecue Pavilions & Cycling Trails",
-      "24/7 Gated Security with Bio-Fencing",
-      "Professional Farm Maintenance for 5 Years",
-      "Community Organic Farming Harvesting"
-    ],
-    connectivity: [
-      "Direct frontage on 4-Lane State Highway",
-      "25 Mins drive from Regional Ring Road (RRR)",
-      "Adjacent to Scenic Eco-Tourism Valley & Lake",
-      "Zero Industrial Pollution Buffer Zone"
-    ]
-  },
-  {
-    id: 3,
-    title: "Mithra Golden Enclave",
-    type: "Highway Commercial & High-Yield Plots",
-    category: "Commercial & Plots",
-    badge: "High ROI Potential",
-    location: "Direct National Highway 65 Junction & Proposed Metro",
-    plotSizes: "200 to 800 Sq. Yards",
-    status: "Ongoing Development",
-    approval: "HMDA Approved with Clear Title",
-    overview: "Strategically situated along the booming economic corridor, ideal for exponential capital appreciation, high rental yields, and high-street commercial ventures.",
-    description: "Mithra Golden Enclave presents an exceptional opportunity for investors and commercial developers. Facing a 60-foot wide sector connecting road with seamless entry to the national highway, these premium plots are surrounded by tech parks, logistics hubs, and leading university campuses.",
+    title: "Royal Heights",
+    type: "HMDA & TG RERA Approved Gated Villa Plots",
+    category: "On Going Projects",
+    badge: "Prime Growth Corridor",
+    location: "Ibrahimpatnam, R.R. Dist, Hyderabad (Near ORR & Sagar Highway)",
+    plotSizes: "150 to 500 Sq. Yards",
+    status: "Ready for Spot Registration",
+    approval: "HMDA & TG RERA Approved Layout",
+    overview: "A prestigious HMDA and TG RERA approved gated villa plots community in Ibrahimpatnam, Ranga Reddy District. Ideally positioned near Gurunanak University, R.R. Collectorate, and Bongulur ORR Junction with complete township infrastructure.",
+    description: "Royal Heights is an exclusive gated villa plots township in Ibrahimpatnam, nestled in Hyderabad's premier southeastern expansion corridor. Offering immediate spot registration, 100% clear titles, and bank loans, Royal Heights features 40' and 33' wide blacktop roads, central landscaped parks, underground drainage, and round-the-clock gated security. Perfectly suited for executive families and investors aiming for rapid capital appreciation close to the Outer Ring Road and upcoming IT & Aerospace hubs.",
     image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
     ],
     specs: {
-      totalArea: "35 Acres",
-      totalUnits: "260 Prime Commercial & Residential Plots",
-      roadWidths: "60', 40' & 33' Heavy-Duty Roads",
-      facingOptions: "Highway Facing & Corner Plots Available",
-      possession: "Development in Progress / Fast Bookings"
+      totalArea: "35 Acres Master Township",
+      totalUnits: "Sanctioned Gated Villa Plots",
+      roadWidths: "40' & 33' Wide Blacktop Roads with Curbs",
+      facingOptions: "East, West & North Facing Plots",
+      possession: "Immediate Registration & Bank Loan Support"
     },
     features: [
-      "60' Wide Master Plan Connecting Road Frontage",
-      "Dedicated Commercial Complex Zone",
-      "Heavy-Duty Concrete Curbs & Paved Walkways",
-      "Central Overhead Water Reservoir",
-      "Smart Solar LED Street Lighting Network",
-      "100% Legal Title Clearances & Bank Loan Support",
-      "Storm Water Drainage & Sewage Treatment Plant",
-      "Commercial Land Use Approvals"
+      "HMDA & TG RERA Sanctioned Master Layout",
+      "100% Vastu Compliant Plot Orientations",
+      "Grand Entrance Arch with 24/7 Security & CCTV",
+      "Wide 40' & 33' BT Roads with Footpaths",
+      "Underground Drainage (UGD) & Electricity Lines",
+      "Overhead Water Reservoir with Tap Connections",
+      "Landscaped Central Park & Children's Play Zone",
+      "Avenue Plantation with Walking & Jogging Tracks",
+      "Bank Loan Available up to 80% with Nationalized Banks",
+      "30-Year Clear Title Search Report"
     ],
     connectivity: [
-      "Direct access to National Highway 65",
-      "3 Mins to Proposed Metro Station Corridor",
-      "8 Mins to Multi-Modal Logistics Hub",
-      "Surrounded by 5 Major Engineering Colleges & Universities"
-    ]
-  },
-  {
-    id: 4,
-    title: "Mithra Serene Heights",
-    type: "Smart Lifestyle Villas & Premium Gated Plots",
-    category: "Luxury Villas",
-    badge: "New Luxury Launch",
-    location: "IT Tech Zone Sector 4, Prime Residential Belt",
-    plotSizes: "180 to 450 Sq. Yards",
-    status: "Pre-Booking Open",
-    approval: "RERA Registered & Bank Approved",
-    overview: "An exclusive community engineered for tech executives and discerning families seeking sustainable luxury, smart automation, and world-class leisure.",
-    description: "Mithra Serene Heights is a boutique 30-acre gated villa community nestled in the city's foremost residential growth pocket. Boasting architectural brilliance, private gardens, an infinity rooftop pool, and multi-tier electronic surveillance, it represents the epitome of high-class community living.",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-    gallery: [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
-    ],
-    specs: {
-      totalArea: "30 Acres",
-      totalUnits: "190 Luxury Villa Plots & Custom Villas",
-      roadWidths: "50' & 40' Wide Paved Boulevards",
-      facingOptions: "East & North Vastu Oriented",
-      possession: "Pre-Launch Bookings with Price Protection"
-    },
-    features: [
-      "3-Tier Smart Security with RFID Boom Barriers",
-      "20,000 Sq. Ft. Designer Clubhouse & Banquet Hall",
-      "Infinity Rooftop Pool & Fully Equipped Gymnasium",
-      "Underground Gas Pipeline & Cabling",
-      "Dedicated EV Charging Stations at every sector",
-      "Tennis, Badminton & Half Basketball Courts",
-      "Senior Citizen Zen Garden & Reflexology Path",
-      "Amphitheater for Cultural Events"
-    ],
-    connectivity: [
-      "12 Mins to Financial District & Major IT Hubs",
-      "7 Mins to Outer Ring Road Exit Junction",
-      "Walkable distance to International Sports Academy",
-      "Close to Top Rated International Schools"
+      "5 Mins to Gurunanak University & Top Educational Institutions",
+      "8 Mins to Ranga Reddy District Collectorate Office",
+      "12 Mins to Bongulur ORR Junction & Exit 12",
+      "15 Mins to Aerospace SEZ, BDL & Multi-Modal Logistics Hub",
+      "25 Mins to Rajiv Gandhi International Airport (RGIA)",
+      "Quick commute to TCS Adibatla & Financial District via ORR"
     ]
   }
 ];
@@ -192,101 +115,101 @@ export const amenitiesList = [
   {
     icon: "ShieldCheck",
     title: "100% Clear Title & Approvals",
-    desc: "HMDA, DTCP, and RERA certified layouts with clear market titles and spot registration assistance."
+    desc: "TG RERA, DTCP, and HMDA certified layouts with 30-year search report and spot registration assistance."
   },
   {
     icon: "Compass",
     title: "100% Vastu Perfection",
-    desc: "Every single layout, plot orientation, and road grid is meticulously aligned with sacred Vastu principles."
+    desc: "Every single layout, plot orientation, and road grid is meticulously aligned with authentic Vastu principles."
   },
   {
     icon: "Road",
-    title: "Wide BT & CC Roads",
-    desc: "Spacious 60', 50', 40', and 33' wide blacktop & cement concrete roads with curbs and pedestrian walkways."
+    title: "Wide CC & BT Roads",
+    desc: "Spacious 33' and 40' wide concrete & blacktop roads with curbing stones and pedestrian footpaths."
   },
   {
     icon: "Trees",
     title: "Avenue Landscaping & Parks",
-    desc: "Lush green designer central parks, flowering tree avenues, manicured lawns, and oxygen-rich microclimates."
+    desc: "Dedicated 10% park areas, flowering tree avenue plantations, children's play zones, and lush greenery."
   },
   {
     icon: "Zap",
-    title: "Underground Cabling & LED Lights",
-    desc: "Clean modern aesthetics with underground electrical cabling, transformers, and automated LED solar lighting."
+    title: "Electricity & Street Lights",
+    desc: "Complete electrical infrastructure with high-efficiency street lights and transformers."
   },
   {
     icon: "Droplets",
     title: "Water & Underground Drainage",
-    desc: "Dedicated overhead water reservoirs, underground drainage system (UGD), and rainwater harvesting pits."
+    desc: "Dedicated overhead water tanks, underground drainage (UGD) networks, and rainwater harvesting."
   },
   {
     icon: "Cctv",
-    title: "24/7 Multi-Tier Security",
-    desc: "Gated entry checkpoints with RFID boom barriers, CCTV surveillance, and round-the-clock trained security guards."
+    title: "24/7 Gated Security",
+    desc: "Compound wall with grand entrance arch, CCTV monitoring, and 24/7 gated security protection."
   },
   {
     icon: "Award",
-    title: "Resort-Style Clubhouses",
-    desc: "Recreational facilities with swimming pools, multi-purpose community halls, indoor games, and gymnasiums."
+    title: "Bank Loan Availability",
+    desc: "Pre-approved plot purchase and villa construction bank loans available from leading nationalized banks."
   }
 ];
 
 export const galleryImages = [
   {
     id: 1,
-    title: "Grand Entrance Archway",
-    category: "Township Layouts",
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80",
-    tag: "Master Layout"
+    title: "Dream City 33' CC Road & Avenue Trees",
+    category: "Dream City",
+    image: "/dream-city-site-1.jpg",
+    tag: "Site Photo"
   },
   {
     id: 2,
-    title: "Luxury Duplex Villa Exterior",
-    category: "Villa Designs",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
-    tag: "Architecture"
+    title: "Dream City Demarcated Villa Plots & Curbs",
+    category: "Dream City",
+    image: "/dream-city-site-2.png",
+    tag: "On-Ground Development"
   },
   {
     id: 3,
+    title: "Dream City Sector Road with Kerbing Stones",
+    category: "Dream City",
+    image: "/dream-city-site-3.jpg",
+    tag: "33' Wide CC Roads"
+  },
+  {
+    id: 4,
+    title: "Dream City Precast Compound Wall & Avenue",
+    category: "Dream City",
+    image: "/dream-city-site-4.png",
+    tag: "Gated Security"
+  },
+  {
+    id: 5,
+    title: "Dream City Master Brochure & Layout",
+    category: "Dream City",
+    image: "/dream-city-card.jpg",
+    tag: "Dream City"
+  },
+  {
+    id: 6,
+    title: "Royal Heights Modern Clubhouse & Swimming Pool",
+    category: "Royal Heights",
+    image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
+    tag: "Royal Heights"
+  },
+  {
+    id: 7,
     title: "Manicured Central Park & Gazebo",
-    category: "Amenities",
+    category: "Royal Heights",
     image: "https://images.unsplash.com/photo-1584738766473-61c083514bf4?auto=format&fit=crop&w=1000&q=80",
     tag: "Parks & Greenery"
   },
   {
-    id: 4,
-    title: "Township Avenue Wide Roads",
-    category: "Township Layouts",
-    image: "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1000&q=80",
-    tag: "Infrastructure"
-  },
-  {
-    id: 5,
-    title: "Modern Clubhouse & Swimming Pool",
-    category: "Clubhouse",
-    image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
-    tag: "Club & Leisure"
-  },
-  {
-    id: 6,
-    title: "Spacious Living Room Interiors",
-    category: "Villa Designs",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80",
-    tag: "Interiors"
-  },
-  {
-    id: 7,
+    id: 8,
     title: "Children's Play Zone & Jogging Track",
-    category: "Amenities",
+    category: "Royal Heights",
     image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
     tag: "Recreation"
-  },
-  {
-    id: 8,
-    title: "Aerial View of Gated Community",
-    category: "Township Layouts",
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
-    tag: "Aerial Masterplan"
   }
 ];
 
@@ -294,25 +217,25 @@ export const testimonials = [
   {
     name: "Dr. K. Srinivas Rao",
     role: "Senior Surgeon, Apollo Hospitals",
-    project: "Mithra Royal Palm County",
+    project: "Dream City",
     rating: 5,
-    comment: "Investing with Real Mithra Townships has been one of the best financial decisions for our family. The HMDA clear title documents were processed effortlessly, and the development speed on site is genuinely remarkable.",
+    comment: "Investing in Dream City with Real Mithra Townships has been one of the best financial decisions for our family. The DTCP and TG RERA documents were processed effortlessly, and the 33' CC road development on site is genuinely remarkable.",
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
   },
   {
     name: "Ananya & Rajesh Verma",
     role: "VP Engineering & Director, MNC",
-    project: "Mithra Serene Heights",
+    project: "Royal Heights",
     rating: 5,
-    comment: "The transparent dealings and zero hidden clauses won our complete trust. The green environment, wide roads, and community club are exactly what we envisioned for our children's future.",
+    comment: "The transparent dealings and zero hidden clauses won our complete trust. Royal Heights' location near Ibrahimpatnam and the Outer Ring Road is unbeatable for our dream villa.",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
   },
   {
     name: "C. Venkat Reddy",
-    role: "NRI Entrepreneur (USA)",
-    project: "Mithra Green Meadows",
+    role: "NRI Investor (Dallas, USA)",
+    project: "Dream City",
     rating: 5,
-    comment: "Being based overseas, buying real estate back home is often stressful. Real Mithra provided seamless digital walkthroughs, live drone camera site updates, and prompt legal verification.",
+    comment: "Being based in the US, purchasing real estate back in Hyderabad requires utmost trust. Real Mithra provided clear title search reports, bank loan coordination, and regular site progress photos.",
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
   }
 ];

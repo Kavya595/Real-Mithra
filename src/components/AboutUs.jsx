@@ -61,11 +61,11 @@ export default function AboutUs({ onOpenFormModal }) {
               {/* Floating Badge Card with Logo */}
               <div className="absolute -bottom-6 -right-4 sm:-right-8 bg-brand-blue-700 text-white p-5 rounded-2xl shadow-xl max-w-xs">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-white p-1 flex items-center justify-center flex-shrink-0">
-                    <img src="/logo.jpg" alt="Logo" className="w-full h-full object-contain" />
+                  <div className="h-12 w-auto rounded-xl overflow-hidden flex-shrink-0 shadow-sm border border-white/20">
+                    <img src="/logo.jpg" alt="Logo" className="h-12 w-auto object-cover rounded-xl" />
                   </div>
                   <div>
-                    <div className="text-xl font-extrabold text-brand-green-400">14+ Years</div>
+                    <div className="text-xl font-extrabold text-brand-green-400">3+ Years</div>
                     <div className="text-xs text-brand-blue-100">Building Dreams & Communities</div>
                   </div>
                 </div>
@@ -89,11 +89,11 @@ export default function AboutUs({ onOpenFormModal }) {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-              Founded with the vision to deliver legal clarity, prime geographic appreciation, and modern infrastructure, <strong className="text-brand-blue-700 font-bold">Real Mithra Townships</strong> has emerged as a premier developer in gated communities, residential layouts, and villa townships.
+              Founded with the vision to deliver legal clarity, prime geographic appreciation, and modern infrastructure, <strong className="text-brand-blue-700 font-bold">Real Mithra Townships</strong> has emerged as a premier developer in DTCP and HMDA approved gated villa layouts, residential townships, and prime land developments.
             </p>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              We don't merely sell plots or villas; we cultivate thriving, secure, and serene environments where families prosper and investments compound. Our commitment to 100% Vastu compliance, clear legal titles, and eco-sustainable green avenues sets us leagues apart.
+              We don't merely sell plots; we cultivate thriving, secure, and serene gated villa communities where families build their dream homes and investments compound. Our commitment to 100% Vastu compliance, clear legal titles, and eco-sustainable green avenues sets us leagues apart.
             </p>
 
             {/* Vision & Mission Mini Cards */}
@@ -138,7 +138,7 @@ export default function AboutUs({ onOpenFormModal }) {
         <div className="mt-20">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              Why 4,500+ Buyers Choose <span className="text-brand-green-500">Real Mithra</span>
+              Why 250+ Customers Choose <span className="text-brand-green-500">Real Mithra</span>
             </h3>
             <p className="text-sm text-slate-600 mt-2">
               Our 4 foundation pillars guarantee peace of mind and lifelong wealth creation.
