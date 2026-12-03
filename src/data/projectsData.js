@@ -3,9 +3,9 @@ export const companyInfo = {
   tagline: "Awaiting Your Dream Home",
   address: "H.No - 2-1-282 Plot No . 83 Mamatha nagar Road No 7 Nagole - 500068",
   reraReg: "TG RERA & DTCP Approved / HMDA Certified",
-  experienceYears: "3+",
-  happyCustomers: "250+",
-  completedProjects: "1+",
+  experienceYears: "14+",
+  happyCustomers: "5k+",
+  completedProjects: "14+",
 };
 
 export const projectsList = [
@@ -20,7 +20,7 @@ export const projectsList = [
     status: "Phase I, II & III Open for Registration",
     approval: "TG RERA & DTCP Approved (Phase I: T.L.P. No. 215/2023/H, Phase II: D.T.L.P. No. 28/2024/DTCP/NLG, Phase III: D.T.L.P. No. 57/2025/DTCP/NLG)",
     overview: "A master-planned DTCP & TG RERA approved mega gated villa plots layout situated right on the Hyderabad - Nagarjunasagar Highway. Designed 100% as per Vastu with all 33' CC roads, overhead water tank, 10% dedicated park area, grand compound wall with arch, underground drainage, and instant bank loan approval.",
-    description: "Real Mithra Townships proudly presents 'Dream City' — your dream destination for premium villa plot ownership along the booming Hyderabad - Nagarjunasagar Highway. Located at Nasarlapally, Chintapalli, Dream City offers 100% Vastu-aligned residential villa plots with top-tier infrastructure including all 33-foot cement concrete (CC) roads with footpaths and kerbing stones, 10% dedicated park area with children's playground, overhead water tank, street lighting, and underground drainage. With full DTCP and TG RERA approvals across Phases I, II, and III, spot registration, and tie-ups with leading banks for easy loans, Dream City offers unmatched lifestyle and exponential capital appreciation.",
+    description: "Real Mithra Townships proudly presents 'Dream City' — your dream destination for premium villa plot ownership along the booming Hyderabad - Nagarjunasagar Highway. Located at Nasarlapally (V), Chintapalli (M), Nalgonda Dist, Dream City offers 100% Vastu-aligned residential villa plots with top-tier infrastructure including all 33-feet cement concrete (CC) roads with footpaths and kerbing stones, 10% dedicated park area with children's playarea, overhead water tank, street lighting, and underground drainage. With full DTCP and TG RERA approvals across Phases I, II, and III, spot registration, and available banks for easy loans, Dream City offers unmatched lifestyle and exponential capital appreciation.",
     image: "/dream-city-card.jpg",
     gallery: [
       "/dream-city-card.jpg",
@@ -34,21 +34,21 @@ export const projectsList = [
       totalArea: "Mega Township Across 3 Phases",
       totalUnits: "Sanctioned Villa Plots (Phases I, II & III)",
       roadWidths: "All 33'-0\" Wide CC Roads with Kerbing Stones",
-      facingOptions: "East, West & North Facing 100% Vastu Plots",
+      facingOptions: "East, West, North & South Facing 100% Vastu Plots",
       possession: "Immediate Spot Registration & Ready for Construction"
     },
     features: [
       "DTCP Approved Layout & TG RERA Registered",
       "Designed 100% as Per Sacred Vastu Principles",
       "All 33' Wide Cement Concrete (CC) Roads",
-      "Electricity Network with Street Lighting",
+      "Electricity & Street Lights",
       "Overhead Water Tank with Reliable Supply",
       "Compound Wall with Grand Entrance Arch",
       "Lush Avenue Plantation along All Roads",
       "Children Park & Landscaped Garden (10% Park Area)",
       "Underground Drainage System (UGD)",
       "Foot Path with Durable Kerbing Stones",
-      "100% Clear Title with 30-Year Legal Scrutiny",
+      "100% Clear Title with Documents",
       "Bank Loan Available with Leading Financial Institutions"
     ],
     connectivity: [
@@ -68,45 +68,52 @@ export const projectsList = [
     type: "HMDA & TG RERA Approved Gated Villa Plots",
     category: "On Going Projects",
     badge: "Prime Growth Corridor",
-    location: "Ibrahimpatnam, R.R. Dist, Hyderabad (Near ORR & Sagar Highway)",
+    location: "Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist.",
     plotSizes: "150 to 500 Sq. Yards",
     status: "Ready for Spot Registration",
     approval: "HMDA & TG RERA Approved Layout",
-    overview: "A prestigious HMDA and TG RERA approved gated villa plots community in Ibrahimpatnam, Ranga Reddy District. Ideally positioned near Gurunanak University, R.R. Collectorate, and Bongulur ORR Junction with complete township infrastructure.",
-    description: "Royal Heights is an exclusive gated villa plots township in Ibrahimpatnam, nestled in Hyderabad's premier southeastern expansion corridor. Offering immediate spot registration, 100% clear titles, and bank loans, Royal Heights features 40' and 33' wide blacktop roads, central landscaped parks, underground drainage, and round-the-clock gated security. Perfectly suited for executive families and investors aiming for rapid capital appreciation close to the Outer Ring Road and upcoming IT & Aerospace hubs.",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+    overview: "A prestigious HMDA and TG RERA approved gated villa plots community in Dandumailaram(V), Ibrahimpatnam(M), Ranga Reddy District. Near Ramoji Film City, Asia's Biggest T.G MSME Green Industrial Park, and 10 Min from ORR Exit No 11 with complete township infrastructure.",
+    description: "Royal Heights is an exclusive gated villa plots township in Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist., nestled in Hyderabad's premier southeastern expansion corridor. Offering immediate spot registration, 100% clear titles, and bank loans, Royal Heights features 30 & 40 B.T roads, kids play area, avenue plantation with footpaths & fountain, underground drainage, and 24x7 gated security. Near Ramoji Film City and Asia's Biggest T.G MSME Green Industrial Park, perfectly suited for families and investors aiming for rapid capital appreciation.",
+    image: "/royal-heights-brochure.png",
     gallery: [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
+      "/royal-heights-brochure.png",
+      "/royal-heights-site-1.jpg",
+      "/royal-heights-site-2.jpg",
+      "/royal-heights-site-3.jpg",
+      "/royal-heights-site-4.jpg"
     ],
     specs: {
-      totalArea: "35 Acres Master Township",
+      totalArea: "10 Acres Master Township",
       totalUnits: "Sanctioned Gated Villa Plots",
-      roadWidths: "40' & 33' Wide Blacktop Roads with Curbs",
-      facingOptions: "East, West & North Facing Plots",
+      roadWidths: "40' & 33' Wide Blacktop Roads with Curbs & Footpaths",
+      facingOptions: "East, West, North & South Facing Plots",
       possession: "Immediate Registration & Bank Loan Support"
     },
     features: [
-      "HMDA & TG RERA Sanctioned Master Layout",
+      "HMDA & RERA Approved Layout",
       "100% Vastu Compliant Plot Orientations",
-      "Grand Entrance Arch with 24/7 Security & CCTV",
-      "Wide 40' & 33' BT Roads with Footpaths",
-      "Underground Drainage (UGD) & Electricity Lines",
-      "Overhead Water Reservoir with Tap Connections",
-      "Landscaped Central Park & Children's Play Zone",
-      "Avenue Plantation with Walking & Jogging Tracks",
-      "Bank Loan Available up to 80% with Nationalized Banks",
-      "30-Year Clear Title Search Report"
+      "Grand Entrance Arch",
+      "30 & 40 B.T Roads",
+      "Under Ground Drainage",
+      "Kids Play Area",
+      "Over Head Water Tank",
+      "Avenue Plantation",
+      "Footpaths & Fountain",
+      "24 X 7 Security",
+      "Bank Loan Available with Nationalized Banks",
+      "100% Clear Title with Documents"
     ],
     connectivity: [
-      "5 Mins to Gurunanak University & Top Educational Institutions",
-      "8 Mins to Ranga Reddy District Collectorate Office",
-      "12 Mins to Bongulur ORR Junction & Exit 12",
-      "15 Mins to Aerospace SEZ, BDL & Multi-Modal Logistics Hub",
-      "25 Mins to Rajiv Gandhi International Airport (RGIA)",
-      "Quick commute to TCS Adibatla & Financial District via ORR"
+      "Near Ramoji Film City",
+      "Very Near to Asia's Biggest T.G MSME Green Industrial Park",
+      "30 Min. Drive from L.B Nagar",
+      "30 Min. Drive from Adibatla TCS, Foxconn",
+      "30 Min. Drive From INFOSYS - Ghatkesar",
+      "30 Min. Drive From RGA Airport",
+      "10 Min. From ORR Exit No 11",
+      "Near By BDL OCTOPUS BELL",
+      "Near By Fruit Market, Near to Ibrahimpatnam, Future City",
+      "Metro Rail Proposed From RFC"
     ]
   }
 ];
@@ -192,24 +199,31 @@ export const galleryImages = [
   },
   {
     id: 6,
-    title: "Royal Heights Modern Clubhouse & Swimming Pool",
+    title: "Royal Heights Panoramic Site & BT Roads",
     category: "Royal Heights",
-    image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80",
-    tag: "Royal Heights"
+    image: "/royal-heights-site-1.jpg",
+    tag: "Site Photo"
   },
   {
     id: 7,
-    title: "Manicured Central Park & Gazebo",
+    title: "Royal Heights Demarcated Plots & Kerbing",
     category: "Royal Heights",
-    image: "https://images.unsplash.com/photo-1584738766473-61c083514bf4?auto=format&fit=crop&w=1000&q=80",
-    tag: "Parks & Greenery"
+    image: "/royal-heights-site-2.jpg",
+    tag: "On-Ground Development"
   },
   {
     id: 8,
-    title: "Children's Play Zone & Jogging Track",
+    title: "Royal Heights Aerial View & Hill Backdrop",
     category: "Royal Heights",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
-    tag: "Recreation"
+    image: "/royal-heights-site-3.jpg",
+    tag: "30' & 40' BT Roads"
+  },
+  {
+    id: 9,
+    title: "Royal Heights Avenue Plantation & Footpaths",
+    category: "Royal Heights",
+    image: "/royal-heights-site-4.jpg",
+    tag: "Footpaths & Avenue"
   }
 ];
 

@@ -281,21 +281,6 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                     </div>
                   </div>
 
-                  {/* Message / Requirements */}
-                  <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                      Specific Requirements / Questions (Optional)
-                    </label>
-                    <textarea
-                      name="message"
-                      rows="3"
-                      placeholder="e.g. Looking for East facing 200 Sq. Yd plot near park..."
-                      value={formData.message}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-green-500 focus:border-brand-green-500 bg-slate-50/50"
-                    ></textarea>
-                  </div>
-
                   {/* Submit Button */}
                   <div className="pt-2">
                     <button

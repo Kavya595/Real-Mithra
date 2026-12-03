@@ -130,16 +130,11 @@ export default function Hero({ onOpenFormModal }) {
                   <h3 className="text-xl font-extrabold text-white">Awaiting Your Dream Home</h3>
                   <p className="text-xs text-slate-200 flex items-center gap-1 mt-1">
                     <MapPin className="w-3.5 h-3.5 text-brand-green-400" />
-                    Dandumailaram • HMDA & TG RERA Approved • 100% Vastu
+                    Dandumailaram • HMDA, DTCP & TG RERA Approved • 100% Vastu
                   </p>
                 </div>
               </div>
-                  <p className="text-xs text-slate-200 flex items-center gap-1 mt-1">
-                    <MapPin className="w-3.5 h-3.5 text-brand-green-400" />
-                    Airport Highway • 45 Acres • 100% Vastu Gated Township
-                  </p>
-                </div>
-              </div>
+
 
               {/* Floating Stat Card 1 */}
               <div className="absolute -bottom-6 -left-4 sm:-left-8 bg-white p-4 rounded-2xl shadow-xl border border-brand-blue-100 flex items-center gap-3.5 animate-float">
@@ -158,7 +153,7 @@ export default function Hero({ onOpenFormModal }) {
                   <Users className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-base font-extrabold text-slate-900">250+</div>
+                  <div className="text-base font-extrabold text-slate-900">5k+</div>
                   <div className="text-[11px] text-slate-500 font-medium">Happy Customers</div>
                 </div>
               </div>
@@ -181,7 +176,7 @@ export default function Hero({ onOpenFormModal }) {
             </div>
             <div className="group p-3.5 sm:p-6 rounded-2xl bg-white/80 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
               <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.completedProjects}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-600 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Project</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-600 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Projects</div>
             </div>
           </div>
         </div>

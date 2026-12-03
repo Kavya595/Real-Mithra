@@ -92,7 +92,7 @@ export default function HomePage({ onOpenFormModal }) {
             <div className="animate-hero-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-brand-blue-200 text-brand-blue-900 text-xs font-bold shadow-md self-start">
               <span className="flex h-2 w-2 rounded-full bg-brand-green-500 animate-ping"></span>
               <Sparkles className="w-4 h-4 text-brand-green-500" />
-              <span>HMDA & TG RERA Approved • 100% Vastu</span>
+              <span>HMDA, DTCP & TG RERA Approved • 100% Vastu</span>
             </div>
 
             {/* Main Headline with Typewriter Animation */}
@@ -172,7 +172,7 @@ export default function HomePage({ onOpenFormModal }) {
             <div className="animate-hero-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-brand-blue-200 text-brand-blue-900 text-xs sm:text-sm font-bold shadow-md">
               <span className="flex h-2 w-2 rounded-full bg-brand-green-500 animate-ping"></span>
               <Sparkles className="w-4 h-4 text-brand-green-500" />
-              <span>HMDA & TG RERA Approved • 100% Vastu</span>
+              <span>HMDA, DTCP & TG RERA Approved • 100% Vastu</span>
             </div>
 
             {/* Main Headline with Typewriter Animation */}
@@ -252,7 +252,7 @@ export default function HomePage({ onOpenFormModal }) {
             </div>
             <div className="group p-3.5 sm:p-6 rounded-2xl bg-brand-blue-50/60 hover:bg-brand-green-500 border border-brand-blue-100 hover:border-brand-green-500 shadow-sm hover:shadow-lg hover:shadow-brand-green-500/25 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
               <div className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-700 group-hover:text-white transition-colors duration-300">{companyInfo.completedProjects}</div>
-              <div className="text-[11px] sm:text-base font-semibold text-slate-700 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Project</div>
+              <div className="text-[11px] sm:text-base font-semibold text-slate-700 group-hover:text-white transition-colors duration-300 mt-1 sm:mt-2">Completed Projects</div>
             </div>
           </div>
         </div>
@@ -361,7 +361,7 @@ export default function HomePage({ onOpenFormModal }) {
                   <Users className="w-6 h-6" />
                 </div>
                 <div>
-                  <div className="text-lg font-extrabold text-slate-900">250+</div>
+                  <div className="text-lg font-extrabold text-slate-900">5k+</div>
                   <div className="text-xs text-slate-500 font-medium">Happy Customers</div>
                 </div>
               </div>
@@ -421,13 +421,13 @@ export default function HomePage({ onOpenFormModal }) {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-brand-blue-50/50 border border-brand-blue-100 hover:border-brand-green-400 hover:shadow-lg transition-all duration-300"
+                  className="p-6 rounded-2xl bg-brand-green-100 border-2 border-transparent hover:border-brand-green-500 shadow-sm hover:shadow-xl hover:shadow-brand-green-500/15 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-brand-green-100 text-brand-green-600 flex items-center justify-center mb-4">
+                  <div className="w-12 h-12 rounded-xl bg-white text-brand-green-700 flex items-center justify-center mb-4 shadow-md border border-brand-green-200">
                     <IconComp className="w-6 h-6" />
                   </div>
                   <h3 className="text-base font-extrabold text-slate-900 mb-2">{item.title}</h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">{item.desc}</p>
+                  <p className="text-xs text-slate-700 leading-relaxed font-medium">{item.desc}</p>
                 </div>
               );
             })}
@@ -438,7 +438,7 @@ export default function HomePage({ onOpenFormModal }) {
             <div className="space-y-2 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-green-400 text-xs font-bold uppercase">
                 <Users className="w-3.5 h-3.5" />
-                Trusted by 250+ Happy Customers
+                Trusted by 5k+ Happy Customers
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold">Ready to Explore Your Future Villa Plot?</h3>
               <p className="text-xs sm:text-sm text-brand-blue-200 max-w-xl">

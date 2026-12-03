@@ -211,7 +211,7 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
                 {project.description}
               </p>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Designed with extreme focus on community well-being, the township features grand entrance gateways with dedicated security sentry posts, LED street illumination, wide concrete pedestrian walkways, and expansive parks.
+                Designed with extreme focus on community well-being, the township features grand entrance gateways with dedicated security sentry posts, street lights, wide concrete pedestrian walkways, and expansive parks.
               </p>
             </div>
 

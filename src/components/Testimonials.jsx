@@ -14,7 +14,7 @@ export default function Testimonials() {
             Customer Experiences
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Trusted by <span className="text-brand-green-500">250+</span> Happy Customers
+            Trusted by <span className="text-brand-green-500">5k+</span> Happy Customers
           </h2>
           <p className="mt-3 text-base text-slate-600">
             Read heartfelt stories from doctors, tech leaders, and NRI investors who made Real Mithra Townships their home and wealth builder.

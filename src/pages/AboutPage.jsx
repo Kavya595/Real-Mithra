@@ -191,7 +191,7 @@ export default function AboutPage({ onOpenFormModal }) {
                   <Users className="w-6 h-6" />
                 </div>
                 <div>
-                  <div className="text-lg font-extrabold text-slate-900">250+</div>
+                  <div className="text-lg font-extrabold text-slate-900">5k+</div>
                   <div className="text-xs text-slate-500 font-medium">Happy Customers</div>
                 </div>
               </div>

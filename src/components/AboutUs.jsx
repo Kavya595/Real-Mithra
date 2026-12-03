@@ -138,7 +138,7 @@ export default function AboutUs({ onOpenFormModal }) {
         <div className="mt-20">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              Why 250+ Customers Choose <span className="text-brand-green-500">Real Mithra</span>
+              Why 5k+ Customers Choose <span className="text-brand-green-500">Real Mithra</span>
             </h3>
             <p className="text-sm text-slate-600 mt-2">
               Our 4 foundation pillars guarantee peace of mind and lifelong wealth creation.
