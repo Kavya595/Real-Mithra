@@ -31,14 +31,57 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    setTimeout(() => {
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      const subject = encodeURIComponent(`Plot Enquiry - ${formData.project} (${formData.name})`);
+      const body = encodeURIComponent(
+        `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\nInterested Project: ${formData.project}\nTarget Budget: ${formData.budget}\nPreferred Visit Date: ${formData.visitDate || 'Not specified'}\nMessage: ${formData.message || 'N/A'}`
+      );
+      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
       setIsSubmitting(false);
       setIsSubmitted(true);
-    }, 1000);
+      return;
+    }
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `Plot Enquiry - ${formData.project} (${formData.name})`,
+          from_name: 'Real Mithra Townships Website',
+          name: formData.name,
+          phone: formData.phone,
+          ...(formData.email ? { email: formData.email } : {}),
+          project: formData.project,
+          budget: formData.budget,
+          visitDate: formData.visitDate || 'Not specified',
+          message: formData.message || 'N/A'
+        })
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setIsSubmitted(true);
+        setTimeout(() => {
+          handleReset();
+        }, 2500);
+      } else {
+        alert(result.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      alert('Network error. Please try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleReset = () => {
@@ -243,7 +286,6 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                         {projectsList.map(p => (
                           <option key={p.id} value={p.title}>{p.title} ({p.category})</option>
                         ))}
-                        <option value="Custom Plot / Bulk Land">Custom Plot / Bulk Land Investment</option>
                       </select>
                     </div>
                   </div>

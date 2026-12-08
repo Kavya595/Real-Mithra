@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { 
   MapPin, 
@@ -23,6 +23,10 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
   const project = projectsList.find((p) => p.id === Number(id)) || projectsList[0];
 
   const [activeImage, setActiveImage] = useState(project.image);
+
+  useEffect(() => {
+    setActiveImage(project.image);
+  }, [project.id, project.image]);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -33,13 +37,63 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    setTimeout(() => {
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      const subject = encodeURIComponent(`Site Visit / Enquiry - ${project.title} (${formData.name})`);
+      const body = encodeURIComponent(
+        `Project: ${project.title}\nName: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email || 'Not provided'}\nPreferred Visit Date: ${formData.preferredDate || 'Not specified'}\nMessage: ${formData.message || 'N/A'}`
+      );
+      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
       setLoading(false);
       setSubmitted(true);
-    }, 800);
+      return;
+    }
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `Site Visit / Enquiry - ${project.title} (${formData.name})`,
+          from_name: 'Real Mithra Townships Website',
+          project: project.title,
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email || 'Not provided',
+          preferredDate: formData.preferredDate || 'Not specified',
+          message: formData.message || 'N/A'
+        })
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setSubmitted(true);
+        setTimeout(() => {
+          setSubmitted(false);
+          setFormData({
+            name: '',
+            phone: '',
+            email: '',
+            preferredDate: '',
+            message: ''
+          });
+        }, 2500);
+      } else {
+        alert(result.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      alert('Network error. Please try again.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleDownloadBrochure = () => {

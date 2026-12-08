@@ -18,17 +18,17 @@ export const projectsList = [
     location: "Nasarlapally (V), Chintapalli (M), Nalgonda Dist. (Hyd - Nagarjunasagar Highway)",
     plotSizes: "165 to 536 Sq. Yards",
     status: "Phase I, II & III Open for Registration",
-    approval: "TG RERA & DTCP Approved (Phase I: T.L.P. No. 215/2023/H, Phase II: D.T.L.P. No. 28/2024/DTCP/NLG, Phase III: D.T.L.P. No. 57/2025/DTCP/NLG)",
+    approval: "TG RERA & DTCP Approved (Phase 1 : D.T.L.P No. 215/2023H - 5.1 Acres, Phase 2 : D.T.L.P No. 20/2024/DTCPO/NLG - 2.3 Acres, Phase 3 : 07/2025/DTCPO/NLG - 1.1 Acres)",
     overview: "A master-planned DTCP & TG RERA approved mega gated villa plots layout situated right on the Hyderabad - Nagarjunasagar Highway. Designed 100% as per Vastu with all 33' CC roads, overhead water tank, 10% dedicated park area, grand compound wall with arch, underground drainage, and instant bank loan approval.",
     description: "Real Mithra Townships proudly presents 'Dream City' — your dream destination for premium villa plot ownership along the booming Hyderabad - Nagarjunasagar Highway. Located at Nasarlapally (V), Chintapalli (M), Nalgonda Dist, Dream City offers 100% Vastu-aligned residential villa plots with top-tier infrastructure including all 33-feet cement concrete (CC) roads with footpaths and kerbing stones, 10% dedicated park area with children's playarea, overhead water tank, street lighting, and underground drainage. With full DTCP and TG RERA approvals across Phases I, II, and III, spot registration, and available banks for easy loans, Dream City offers unmatched lifestyle and exponential capital appreciation.",
     image: "/dream-city-card.jpg",
     gallery: [
       "/dream-city-card.jpg",
-      "/dream-city-site-1.jpg",
-      "/dream-city-site-2.png",
-      "/dream-city-site-3.jpg",
-      "/dream-city-site-4.png",
-      "/hero-house-family-bg.jpg"
+      "/dream-city-new-1.jpg",
+      "/dream-city-new-2.jpg",
+      "/dream-city-new-3.jpg",
+      "/dream-city-new-4.jpg",
+      "/dream-city-new-5.jpg"
     ],
     specs: {
       totalArea: "Mega Township Across 3 Phases",
@@ -44,7 +44,6 @@ export const projectsList = [
       "Electricity & Street Lights",
       "Overhead Water Tank with Reliable Supply",
       "Compound Wall with Grand Entrance Arch",
-      "Lush Avenue Plantation along All Roads",
       "Children Park & Landscaped Garden (10% Park Area)",
       "Underground Drainage System (UGD)",
       "Foot Path with Durable Kerbing Stones",
@@ -71,16 +70,16 @@ export const projectsList = [
     location: "Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist.",
     plotSizes: "150 to 500 Sq. Yards",
     status: "Ready for Spot Registration",
-    approval: "HMDA & TG RERA Approved Layout",
+    approval: "HMDA & TG RERA Approved Layout (HMDA L.P No : 000125/10/PLG/HMDA 2021)",
     overview: "A prestigious HMDA and TG RERA approved gated villa plots community in Dandumailaram(V), Ibrahimpatnam(M), Ranga Reddy District. Near Ramoji Film City, Asia's Biggest T.G MSME Green Industrial Park, and 10 Min from ORR Exit No 11 with complete township infrastructure.",
     description: "Royal Heights is an exclusive gated villa plots township in Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist., nestled in Hyderabad's premier southeastern expansion corridor. Offering immediate spot registration, 100% clear titles, and bank loans, Royal Heights features 30 & 40 B.T roads, kids play area, avenue plantation with footpaths & fountain, underground drainage, and 24x7 gated security. Near Ramoji Film City and Asia's Biggest T.G MSME Green Industrial Park, perfectly suited for families and investors aiming for rapid capital appreciation.",
     image: "/royal-heights-brochure.png",
     gallery: [
       "/royal-heights-brochure.png",
-      "/royal-heights-site-1.jpg",
-      "/royal-heights-site-2.jpg",
-      "/royal-heights-site-3.jpg",
-      "/royal-heights-site-4.jpg"
+      "/royal-heights-site-5.jpg",
+      "/royal-heights-site-6.jpg",
+      "/royal-heights-site-7.jpg",
+      "/royal-heights-site-8.jpg"
     ],
     specs: {
       totalArea: "10 Acres Master Township",
@@ -164,66 +163,66 @@ export const amenitiesList = [
 export const galleryImages = [
   {
     id: 1,
-    title: "Dream City 33' CC Road & Avenue Trees",
+    title: "Dream City 33' CC Road & Electricity Poles",
     category: "Dream City",
-    image: "/dream-city-site-1.jpg",
-    tag: "Site Photo"
-  },
-  {
-    id: 2,
-    title: "Dream City Demarcated Villa Plots & Curbs",
-    category: "Dream City",
-    image: "/dream-city-site-2.png",
-    tag: "On-Ground Development"
-  },
-  {
-    id: 3,
-    title: "Dream City Sector Road with Kerbing Stones",
-    category: "Dream City",
-    image: "/dream-city-site-3.jpg",
+    image: "/dream-city-new-1.jpg",
     tag: "33' Wide CC Roads"
   },
   {
-    id: 4,
-    title: "Dream City Precast Compound Wall & Avenue",
+    id: 2,
+    title: "Dream City Precast Compound Wall & Kerbing",
     category: "Dream City",
-    image: "/dream-city-site-4.png",
+    image: "/dream-city-new-2.jpg",
     tag: "Gated Security"
   },
   {
-    id: 5,
-    title: "Dream City Master Brochure & Layout",
+    id: 3,
+    title: "Dream City Dedicated Park & Fencing",
     category: "Dream City",
-    image: "/dream-city-card.jpg",
-    tag: "Dream City"
+    image: "/dream-city-new-3.jpg",
+    tag: "10% Park Area"
   },
   {
-    id: 6,
-    title: "Royal Heights Panoramic Site & BT Roads",
-    category: "Royal Heights",
-    image: "/royal-heights-site-1.jpg",
-    tag: "Site Photo"
-  },
-  {
-    id: 7,
-    title: "Royal Heights Demarcated Plots & Kerbing",
-    category: "Royal Heights",
-    image: "/royal-heights-site-2.jpg",
+    id: 4,
+    title: "Dream City Demarcated Villa Plots",
+    category: "Dream City",
+    image: "/dream-city-new-4.jpg",
     tag: "On-Ground Development"
   },
   {
-    id: 8,
-    title: "Royal Heights Aerial View & Hill Backdrop",
+    id: 5,
+    title: "Dream City Internal CC Roads & Greenery",
+    category: "Dream City",
+    image: "/dream-city-new-5.jpg",
+    tag: "Site Photo"
+  },
+  {
+    id: 6,
+    title: "Royal Heights Internal Road & Compound Wall",
     category: "Royal Heights",
-    image: "/royal-heights-site-3.jpg",
-    tag: "30' & 40' BT Roads"
+    image: "/royal-heights-site-5.jpg",
+    tag: "Gated Security"
+  },
+  {
+    id: 7,
+    title: "Royal Heights Wide Roads & Kerbing Stones",
+    category: "Royal Heights",
+    image: "/royal-heights-site-6.jpg",
+    tag: "Road Infrastructure"
+  },
+  {
+    id: 8,
+    title: "Royal Heights Corner Plot & Curbs",
+    category: "Royal Heights",
+    image: "/royal-heights-site-7.jpg",
+    tag: "Demarcated Plots"
   },
   {
     id: 9,
-    title: "Royal Heights Avenue Plantation & Footpaths",
+    title: "Royal Heights Township Layout & Electricity",
     category: "Royal Heights",
-    image: "/royal-heights-site-4.jpg",
-    tag: "Footpaths & Avenue"
+    image: "/royal-heights-site-8.jpg",
+    tag: "On-Ground Development"
   }
 ];
 

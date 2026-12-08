@@ -15,20 +15,66 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (defaultProject) {
+    const validProjects = projectsList.map(p => p.title);
+    if (defaultProject && validProjects.includes(defaultProject)) {
       setFormData(prev => ({ ...prev, project: defaultProject }));
+    } else {
+      setFormData(prev => ({ ...prev, project: projectsList[0]?.title || 'Dream City' }));
     }
   }, [defaultProject]);
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    setTimeout(() => {
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      const subject = encodeURIComponent(`Enquiry - ${formData.project || 'Real Mithra Townships'} (${formData.name})`);
+      const body = encodeURIComponent(
+        `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email || 'Not provided'}\nProject: ${formData.project}\nMessage: ${formData.message || 'N/A'}`
+      );
+      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
       setLoading(false);
       setSubmitted(true);
-    }, 800);
+      return;
+    }
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `Enquiry - ${formData.project || 'Real Mithra Townships'} (${formData.name})`,
+          from_name: 'Real Mithra Townships Website',
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email || 'Not provided',
+          project: formData.project,
+          message: formData.message || 'N/A'
+        })
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setSubmitted(true);
+        setTimeout(() => {
+          setFormData(prev => ({ ...prev, name: '', phone: '', email: '', message: '' }));
+          handleClose();
+        }, 2500);
+      } else {
+        alert(result.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      alert('Network error. Please try again.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleClose = () => {
@@ -71,7 +117,7 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
               </div>
               <h4 className="text-2xl font-extrabold text-slate-900">Thank You, {formData.name}!</h4>
               <p className="text-sm text-slate-600">
-                Your enquiry for <strong className="text-brand-blue-700">{formData.project}</strong> has been logged. Our dedicated township relationship manager will contact you on <strong className="text-slate-900">{formData.phone}</strong> in a few minutes.
+                Our dedicated township relationship manager will contact you on <strong className="text-slate-900">{formData.phone}</strong> in a few minutes.
               </p>
               <button
                 type="button"
@@ -138,7 +184,6 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
                       {p.title}
                     </option>
                   ))}
-                  <option value="General Township Inquiry">General Township Inquiry</option>
                 </select>
               </div>
 
