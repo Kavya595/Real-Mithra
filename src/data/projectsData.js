@@ -106,7 +106,7 @@ export const projectsList = [
     connectivity: [
       "Near Ramoji Film City",
       "Very Near to Asia's Biggest T.G MSME Green Industrial Park",
-      "30 Min. Drive from L.B Nagar",
+      "28 Km from L.B Nagar",
       "30 Min. Drive from Adibatla TCS, Foxconn",
       "30 Min. Drive From INFOSYS - Ghatkesar",
       "30 Min. Drive From RGA Airport",

@@ -99,13 +99,13 @@ export default function HomePage({ onOpenFormModal }) {
             <h1 className="typewriter text-2xl sm:text-3xl font-extrabold leading-tight tracking-tight min-h-[64px] sm:min-h-[76px]">
               <span className="text-white">{p1}</span>
               {p2 && (
-                <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">
+                <span className="text-brand-green-500 whitespace-nowrap">
                   {p2}
                 </span>
               )}
               {charIndex > p1Len + p2Len && <br />}
               {p3 && (
-                <span className="text-brand-blue-300">
+                <span className="text-brand-blue-600">
                   {p3.trimStart()}
                 </span>
               )}
@@ -129,16 +129,16 @@ export default function HomePage({ onOpenFormModal }) {
 
             {/* 3 Value Pillars Badges (After the Image) */}
             <div className="animate-hero-badges flex flex-wrap items-center gap-2 pt-1">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
-                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-400 flex-shrink-0" />
                 <span>100% Clear Title</span>
               </div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
-                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-400 flex-shrink-0" />
                 <span>100% Vastu Aligned</span>
               </div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-200/80 text-slate-900 text-[11px] font-bold shadow-sm">
-                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-[11px] font-bold shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green-400 flex-shrink-0" />
                 <span>Spot Registration</span>
               </div>
             </div>
@@ -179,13 +179,13 @@ export default function HomePage({ onOpenFormModal }) {
             <h1 className="typewriter text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-[1.14] tracking-tight drop-shadow-md min-h-[110px] lg:min-h-[135px] xl:min-h-[148px]">
               <span className="text-white">{p1}</span>
               {p2 && (
-                <span className="text-brand-green-400 whitespace-nowrap text-gradient-shimmer">
+                <span className="text-brand-green-500 whitespace-nowrap">
                   {p2}
                 </span>
               )}
               {charIndex > p1Len + p2Len && <br />}
               {p3 && (
-                <span className="text-brand-blue-300">
+                <span className="text-brand-blue-600">
                   {p3.trimStart()}
                 </span>
               )}
@@ -199,16 +199,16 @@ export default function HomePage({ onOpenFormModal }) {
 
             {/* 3 Value Pillars Badges (100% Clear Title, 100% Vastu Aligned, Spot Registration) */}
             <div className="animate-hero-badges flex flex-wrap items-center gap-3 pt-1">
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
-                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
                 <span>100% Clear Title</span>
               </div>
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
-                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
                 <span>100% Vastu Aligned</span>
               </div>
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 text-slate-900 text-xs sm:text-sm font-bold shadow-md">
-                <CheckCircle2 className="w-4 h-4 text-brand-green-500 flex-shrink-0" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-blue-600 border border-brand-blue-500/80 text-white text-xs sm:text-sm font-bold shadow-md">
+                <CheckCircle2 className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
                 <span>Spot Registration</span>
               </div>
             </div>

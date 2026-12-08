@@ -5,7 +5,8 @@ import {
   ArrowUp, 
   ShieldCheck, 
   ChevronRight,
-  FileText
+  FileText,
+  Mail
 } from 'lucide-react';
 import { companyInfo, projectsList } from '../data/projectsData';
 
@@ -124,6 +125,12 @@ export default function Footer({ onOpenFormModal }) {
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-brand-green-400 flex-shrink-0 mt-0.5" />
                 <span>{companyInfo.address}</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
+                <a href="mailto:realmithratownships@gmail.com" className="hover:text-brand-green-400 transition-colors">
+                  realmithratownships@gmail.com
+                </a>
               </div>
             </div>
           </div>
