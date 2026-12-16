@@ -6,7 +6,8 @@ import {
   ShieldCheck, 
   ChevronRight,
   FileText,
-  Mail
+  Mail,
+  Phone
 } from 'lucide-react';
 import { companyInfo, projectsList } from '../data/projectsData';
 
@@ -130,6 +131,12 @@ export default function Footer({ onOpenFormModal }) {
                 <Mail className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
                 <a href="mailto:realmithratownships@gmail.com" className="hover:text-brand-green-400 transition-colors">
                   realmithratownships@gmail.com
+                </a>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
+                <a href="tel:9440515404" className="hover:text-brand-green-400 transition-colors">
+                  Contact No : 9440515404
                 </a>
               </div>
             </div>

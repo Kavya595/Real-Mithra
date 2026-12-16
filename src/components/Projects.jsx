@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { 
   MapPin, 
   Check, 
@@ -14,6 +15,7 @@ import {
 import { projectsList } from '../data/projectsData';
 
 export default function Projects({ onOpenFormModal }) {
+  const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState('On Going Projects');
   const [activeProjectModal, setActiveProjectModal] = useState(null);
 
@@ -66,7 +68,8 @@ export default function Projects({ onOpenFormModal }) {
           {filteredProjects.map((project) => (
             <div
               key={project.id}
-              className="bg-white rounded-3xl overflow-hidden border border-brand-blue-200/80 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col group"
+              onClick={() => navigate(`/projects/${project.id}`)}
+              className="bg-white rounded-3xl overflow-hidden border border-brand-blue-200/80 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col group cursor-pointer"
             >
               {/* Project Image Container */}
               <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-900">

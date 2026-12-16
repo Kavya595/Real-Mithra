@@ -1,6 +1,7 @@
 export const companyInfo = {
   name: "Real Mithra Townships",
   tagline: "Awaiting Your Dream Home",
+  phone: "+91 9440515404",
   address: "H.No - 2-1-282 Plot No . 83 Mamatha nagar Road No 7 Nagole - 500068",
   reraReg: "TG RERA & DTCP Approved / HMDA Certified",
   experienceYears: "14+",
@@ -18,7 +19,7 @@ export const projectsList = [
     location: "Nasarlapally (V), Chintapalli (M), Nalgonda Dist. (Hyd - Nagarjunasagar Highway)",
     plotSizes: "165 to 536 Sq. Yards",
     status: "Phase I, II & III Open for Registration",
-    approval: "TG RERA & DTCP Approved (Phase 1 : D.T.L.P No. 215/2023H - 5.1 Acres, Phase 2 : D.T.L.P No. 20/2024/DTCPO/NLG - 2.3 Acres, Phase 3 : 07/2025/DTCPO/NLG - 1.1 Acres)",
+    approval: "TG RERA & DTCP Approved (Phase 1 : D.T.L.P No. 215/2023-H, Phase 2 : D.T.L.P No. 20/2024/DTCPO/NLG, Phase 3 : 07/2025/DTCPO/NLG)",
     overview: "A master-planned DTCP & TG RERA approved mega gated villa plots layout situated right on the Hyderabad - Nagarjunasagar Highway. Designed 100% as per Vastu with all 33' CC roads, overhead water tank, 10% dedicated park area, grand compound wall with arch, underground drainage, and instant bank loan approval.",
     description: "Real Mithra Townships proudly presents 'Dream City' — your dream destination for premium villa plot ownership along the booming Hyderabad - Nagarjunasagar Highway. Located at Nasarlapally (V), Chintapalli (M), Nalgonda Dist, Dream City offers 100% Vastu-aligned residential villa plots with top-tier infrastructure including all 33-feet cement concrete (CC) roads with footpaths and kerbing stones, 10% dedicated park area with children's playarea, overhead water tank, street lighting, and underground drainage. With full DTCP and TG RERA approvals across Phases I, II, and III, spot registration, and available banks for easy loans, Dream City offers unmatched lifestyle and exponential capital appreciation.",
     image: "/dream-city-card.jpg",
@@ -31,7 +32,7 @@ export const projectsList = [
       "/dream-city-new-5.jpg"
     ],
     specs: {
-      totalArea: "Mega Township Across 3 Phases",
+      totalArea: "14 Acres Master Township",
       totalUnits: "Sanctioned Villa Plots (Phases I, II & III)",
       roadWidths: "All 33'-0\" Wide CC Roads with Kerbing Stones",
       facingOptions: "East, West, North & South Facing 100% Vastu Plots",
@@ -59,7 +60,9 @@ export const projectsList = [
       "25 Mins to Upcoming Future City",
       "40 Mins to Outer Ring Road (ORR) & TCS",
       "60 Mins Drive to L.B. Nagar Metro Station"
-    ]
+    ],
+    mapCoords: "16°48'22.5\"N 78°51'02.4\"E",
+    mapEmbedUrl: "https://maps.google.com/maps?q=16.80625,78.850667&z=15&output=embed"
   },
   {
     id: 2,
@@ -70,7 +73,7 @@ export const projectsList = [
     location: "Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist.",
     plotSizes: "150 to 500 Sq. Yards",
     status: "Ready for Spot Registration",
-    approval: "HMDA & TG RERA Approved Layout (HMDA L.P No : 000125/10/PLG/HMDA 2021)",
+    approval: "HMDA & TG RERA Approved Layout (L. P No: 000125/10/plg/hmda 2021)",
     overview: "A prestigious HMDA and TG RERA approved gated villa plots community in Dandumailaram(V), Ibrahimpatnam(M), Ranga Reddy District. Near Ramoji Film City, Asia's Biggest T.G MSME Green Industrial Park, and 10 Min from ORR Exit No 11 with complete township infrastructure.",
     description: "Royal Heights is an exclusive gated villa plots township in Dandumailaram(V), Ibrahimpatnam(M), R.R. Dist., nestled in Hyderabad's premier southeastern expansion corridor. Offering immediate spot registration, 100% clear titles, and bank loans, Royal Heights features 30 & 40 B.T roads, kids play area, avenue plantation with footpaths & fountain, underground drainage, and 24x7 gated security. Near Ramoji Film City and Asia's Biggest T.G MSME Green Industrial Park, perfectly suited for families and investors aiming for rapid capital appreciation.",
     image: "/royal-heights-brochure.png",
@@ -113,7 +116,9 @@ export const projectsList = [
       "Near By BDL OCTOPUS BELL",
       "Near By Fruit Market, Near to Ibrahimpatnam, Future City",
       "Metro Rail Proposed From RFC"
-    ]
+    ],
+    mapCoords: "17°14'27.3\"N 78°45'33.4\"E",
+    mapEmbedUrl: "https://maps.google.com/maps?q=17.240917,78.759278&z=15&output=embed"
   }
 ];
 

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { 
   MapPin, 
   Check, 
@@ -13,6 +13,7 @@ import {
 import { projectsList } from '../data/projectsData';
 
 export default function ProjectsPage({ onOpenFormModal }) {
+  const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState('On Going Projects');
 
   const categories = ['On Going Projects', 'Completed Projects'];
@@ -64,7 +65,8 @@ export default function ProjectsPage({ onOpenFormModal }) {
               {filteredProjects.map((project) => (
                 <div
                   key={project.id}
-                  className="bg-white rounded-3xl overflow-hidden border border-brand-blue-200/80 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group"
+                  onClick={() => navigate(`/projects/${project.id}`)}
+                  className="bg-white rounded-3xl overflow-hidden border border-brand-blue-200/80 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group cursor-pointer"
                 >
                   <div>
                     {/* Image Container with Badges */}

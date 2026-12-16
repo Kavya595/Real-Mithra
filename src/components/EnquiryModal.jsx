@@ -29,17 +29,7 @@ export default function EnquiryModal({ isOpen, onClose, defaultProject }) {
     e.preventDefault();
     setLoading(true);
 
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
-    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      const subject = encodeURIComponent(`Enquiry - ${formData.project || 'Real Mithra Townships'} (${formData.name})`);
-      const body = encodeURIComponent(
-        `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email || 'Not provided'}\nProject: ${formData.project}\nMessage: ${formData.message || 'N/A'}`
-      );
-      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
-      setLoading(false);
-      setSubmitted(true);
-      return;
-    }
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'e1afb9b6-b682-48a8-af35-cdbfb5b78321';
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {

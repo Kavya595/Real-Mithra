@@ -8,7 +8,8 @@ import {
   Building, 
   MessageSquare,
   ShieldCheck,
-  Sparkles
+  Sparkles,
+  Phone
 } from 'lucide-react';
 import { companyInfo, projectsList } from '../data/projectsData';
 
@@ -35,17 +36,7 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
     e.preventDefault();
     setIsSubmitting(true);
 
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
-    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      const subject = encodeURIComponent(`Plot Enquiry - ${formData.project} (${formData.name})`);
-      const body = encodeURIComponent(
-        `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\nInterested Project: ${formData.project}\nTarget Budget: ${formData.budget}\nPreferred Visit Date: ${formData.visitDate || 'Not specified'}\nMessage: ${formData.message || 'N/A'}`
-      );
-      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      return;
-    }
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'e1afb9b6-b682-48a8-af35-cdbfb5b78321';
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -140,6 +131,16 @@ export default function ContactSection({ selectedProject, hideHeader = false }) 
                   <div>
                     <strong className="block text-slate-900 font-bold mb-0.5">Address:</strong>
                     <span>{companyInfo.address}</span>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <Phone className="w-5 h-5 text-brand-blue-600 flex-shrink-0" />
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    <strong className="text-slate-900 font-bold">Contact No:</strong>
+                    <a href="tel:9440515404" className="hover:text-brand-blue-600 transition-colors font-semibold">
+                      9440515404
+                    </a>
                   </div>
                 </div>
 

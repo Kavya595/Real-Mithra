@@ -41,17 +41,7 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
     e.preventDefault();
     setLoading(true);
 
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
-    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      const subject = encodeURIComponent(`Site Visit / Enquiry - ${project.title} (${formData.name})`);
-      const body = encodeURIComponent(
-        `Project: ${project.title}\nName: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email || 'Not provided'}\nPreferred Visit Date: ${formData.preferredDate || 'Not specified'}\nMessage: ${formData.message || 'N/A'}`
-      );
-      window.location.href = `mailto:realmithratownships@gmail.com?subject=${subject}&body=${body}`;
-      setLoading(false);
-      setSubmitted(true);
-      return;
-    }
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'e1afb9b6-b682-48a8-af35-cdbfb5b78321';
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -144,7 +134,7 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-                {project.title}
+                {project.title}{project.id === 1 ? ' (Highway Facing Venture)' : ''}
               </h1>
 
               <p className="mt-2 text-sm sm:text-base text-slate-500 flex items-center gap-1.5">
@@ -304,6 +294,34 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
                 ))}
               </div>
             </div>
+
+            {/* Project Location Map */}
+            {project.mapEmbedUrl && (
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-brand-blue-100 shadow-sm">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                  <h3 className="text-xl font-extrabold text-slate-900 flex items-center gap-2">
+                    <MapPin className="w-5 h-5 text-brand-green-500" />
+                    Project Location Map
+                  </h3>
+                  {project.mapCoords && (
+                    <span className="text-xs font-bold text-brand-blue-700 bg-brand-blue-50 px-3 py-1 rounded-full border border-brand-blue-100">
+                      {project.mapCoords}
+                    </span>
+                  )}
+                </div>
+
+                <div className="w-full h-72 sm:h-96 rounded-2xl overflow-hidden border border-brand-blue-100">
+                  <iframe
+                    src={project.mapEmbedUrl}
+                    title={`${project.title} Google Map Location`}
+                    className="w-full h-full border-0"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  ></iframe>
+                </div>
+              </div>
+            )}
 
           </div>
 
