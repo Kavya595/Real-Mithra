@@ -82,7 +82,11 @@ export const projectsList = [
       "/royal-heights-site-5.jpg",
       "/royal-heights-site-6.jpg",
       "/royal-heights-site-7.jpg",
-      "/royal-heights-site-8.jpg"
+      "/royal-heights-site-8.jpg",
+      "/royal-heights-new-1.jpg",
+      "/royal-heights-new-2.jpg",
+      "/royal-heights-new-3.jpg",
+      "/royal-heights-new-4.jpg"
     ],
     specs: {
       totalArea: "10 Acres Master Township",
@@ -228,6 +232,34 @@ export const galleryImages = [
     category: "Royal Heights",
     image: "/royal-heights-site-8.jpg",
     tag: "On-Ground Development"
+  },
+  {
+    id: 101,
+    title: "Royal Heights Overhead Water Tank & BT Road",
+    category: "Royal Heights",
+    image: "/royal-heights-new-1.jpg",
+    tag: "Water Supply"
+  },
+  {
+    id: 102,
+    title: "Royal Heights Avenue Plantation & Footpaths",
+    category: "Royal Heights",
+    image: "/royal-heights-new-2.jpg",
+    tag: "Avenue Plantation"
+  },
+  {
+    id: 103,
+    title: "Royal Heights Landscaped Road & Hill View",
+    category: "Royal Heights",
+    image: "/royal-heights-new-3.jpg",
+    tag: "Scenic View"
+  },
+  {
+    id: 104,
+    title: "Royal Heights Aerial Layout & Plots",
+    category: "Royal Heights",
+    image: "/royal-heights-new-4.jpg",
+    tag: "Aerial View"
   }
 ];
 
