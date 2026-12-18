@@ -82,7 +82,8 @@ export const projectsList = [
       "/royal-heights-new-1.jpg",
       "/royal-heights-new-2.jpg",
       "/royal-heights-new-3.jpg",
-      "/royal-heights-new-4.jpg"
+      "/royal-heights-new-4.jpg",
+      "/royal-heights-video.mp4"
     ],
     specs: {
       totalArea: "10 Acres Master Township",
@@ -228,6 +229,13 @@ export const galleryImages = [
     category: "Royal Heights",
     image: "/royal-heights-new-4.jpg",
     tag: "Aerial View"
+  },
+  {
+    id: 105,
+    title: "Royal Heights Site Tour Video",
+    category: "Royal Heights",
+    image: "/royal-heights-video.mp4",
+    tag: "Video Tour"
   }
 ];
 
