@@ -79,10 +79,6 @@ export const projectsList = [
     image: "/royal-heights-brochure.png",
     gallery: [
       "/royal-heights-brochure.png",
-      "/royal-heights-site-5.jpg",
-      "/royal-heights-site-6.jpg",
-      "/royal-heights-site-7.jpg",
-      "/royal-heights-site-8.jpg",
       "/royal-heights-new-1.jpg",
       "/royal-heights-new-2.jpg",
       "/royal-heights-new-3.jpg",
@@ -204,34 +200,6 @@ export const galleryImages = [
     category: "Dream City",
     image: "/dream-city-video.mp4",
     tag: "Video Tour"
-  },
-  {
-    id: 6,
-    title: "Royal Heights Internal Road & Compound Wall",
-    category: "Royal Heights",
-    image: "/royal-heights-site-5.jpg",
-    tag: "Gated Security"
-  },
-  {
-    id: 7,
-    title: "Royal Heights Wide Roads & Kerbing Stones",
-    category: "Royal Heights",
-    image: "/royal-heights-site-6.jpg",
-    tag: "Road Infrastructure"
-  },
-  {
-    id: 8,
-    title: "Royal Heights Corner Plot & Curbs",
-    category: "Royal Heights",
-    image: "/royal-heights-site-7.jpg",
-    tag: "Demarcated Plots"
-  },
-  {
-    id: 9,
-    title: "Royal Heights Township Layout & Electricity",
-    category: "Royal Heights",
-    image: "/royal-heights-site-8.jpg",
-    tag: "On-Ground Development"
   },
   {
     id: 101,
