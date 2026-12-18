@@ -84,11 +84,30 @@ export default function GalleryPage({ onOpenFormModal }) {
                 onClick={() => openLightbox(item)}
                 className="group relative h-64 sm:h-72 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-blue-100 bg-slate-100"
               >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
+                {item.image.endsWith('.mp4') ? (
+                  <>
+                    <video
+                      src={item.image}
+                      poster="/dream-city-card.jpg"
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                      <span className="w-12 h-12 rounded-full bg-white/90 text-slate-900 flex items-center justify-center text-base font-bold pl-1 shadow-lg">
+                        ▶
+                      </span>
+                    </div>
+                  </>
+                ) : (
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                )}
 
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-black/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
 
@@ -151,11 +170,22 @@ export default function GalleryPage({ onOpenFormModal }) {
           </button>
 
           <div className="max-w-4xl max-h-[85vh] flex flex-col items-center">
-            <img
-              src={selectedImage.image}
-              alt={selectedImage.title}
-              className="max-h-[70vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-white/10"
-            />
+            {selectedImage.image.endsWith('.mp4') ? (
+              <video
+                src={selectedImage.image}
+                controls
+                autoPlay
+                loop
+                playsInline
+                className="max-h-[70vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-white/10"
+              />
+            ) : (
+              <img
+                src={selectedImage.image}
+                alt={selectedImage.title}
+                className="max-h-[70vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-white/10"
+              />
+            )}
             <div className="mt-4 text-center text-white">
               <span className="text-xs font-bold text-brand-green-400 uppercase tracking-widest">{selectedImage.category}</span>
               <h3 className="text-xl font-bold mt-1">{selectedImage.title}</h3>

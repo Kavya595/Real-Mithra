@@ -176,14 +176,26 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
             {/* Image Gallery Showcase */}
             <div className="bg-white rounded-3xl p-4 sm:p-6 border border-brand-blue-100 shadow-md">
               <div className="relative h-80 sm:h-[480px] rounded-2xl overflow-hidden bg-slate-950 mb-4 flex items-center justify-center">
-                <img
-                  src={activeImage}
-                  alt={project.title}
-                  className="w-full h-full object-contain transition-all duration-300"
-                />
-                <div className="absolute top-4 left-4 bg-slate-950/70 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+                {activeImage?.endsWith('.mp4') ? (
+                  <video
+                    src={activeImage}
+                    controls
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    className="w-full h-full object-contain"
+                  />
+                ) : (
+                  <img
+                    src={activeImage}
+                    alt={project.title}
+                    className="w-full h-full object-contain transition-all duration-300"
+                  />
+                )}
+                <div className="absolute top-4 left-4 bg-slate-950/70 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 pointer-events-none">
                   <Sparkles className="w-3.5 h-3.5 text-brand-green-400" />
-                  <span>Verified Township Photo</span>
+                  <span>{activeImage?.endsWith('.mp4') ? 'Township Video Tour' : 'Verified Township Photo'}</span>
                 </div>
               </div>
 
@@ -200,7 +212,16 @@ export default function ProjectDetailPage({ onOpenFormModal }) {
                         : 'border-slate-200 hover:border-brand-blue-400 opacity-80 hover:opacity-100'
                     }`}
                   >
-                    <img src={thumb} alt={`Thumbnail ${idx}`} className="w-full h-full object-cover" />
+                    {thumb.endsWith('.mp4') ? (
+                      <>
+                        <video src={thumb} muted className="w-full h-full object-cover" />
+                        <div className="absolute inset-0 bg-black/35 flex items-center justify-center">
+                          <span className="w-7 h-7 rounded-full bg-white/90 text-slate-900 flex items-center justify-center text-xs font-bold pl-0.5">▶</span>
+                        </div>
+                      </>
+                    ) : (
+                      <img src={thumb} alt={`Thumbnail ${idx}`} className="w-full h-full object-cover" />
+                    )}
                   </button>
                 ))}
               </div>

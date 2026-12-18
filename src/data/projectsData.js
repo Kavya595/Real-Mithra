@@ -28,8 +28,8 @@ export const projectsList = [
       "/dream-city-new-1.jpg",
       "/dream-city-new-2.jpg",
       "/dream-city-new-3.jpg",
-      "/dream-city-new-4.jpg",
-      "/dream-city-new-5.jpg"
+      "/dream-city-new-5.jpg",
+      "/dream-city-video.mp4"
     ],
     specs: {
       totalArea: "14 Acres Master Township",
@@ -188,18 +188,18 @@ export const galleryImages = [
     tag: "10% Park Area"
   },
   {
-    id: 4,
-    title: "Dream City Demarcated Villa Plots",
-    category: "Dream City",
-    image: "/dream-city-new-4.jpg",
-    tag: "On-Ground Development"
-  },
-  {
     id: 5,
     title: "Dream City Internal CC Roads & Greenery",
     category: "Dream City",
     image: "/dream-city-new-5.jpg",
     tag: "Site Photo"
+  },
+  {
+    id: 100,
+    title: "Dream City Site Tour Video",
+    category: "Dream City",
+    image: "/dream-city-video.mp4",
+    tag: "Video Tour"
   },
   {
     id: 6,
