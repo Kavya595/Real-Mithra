@@ -88,7 +88,6 @@ export default function GalleryPage({ onOpenFormModal }) {
                   <>
                     <video
                       src={item.image}
-                      poster="/dream-city-card.jpg"
                       autoPlay
                       muted
                       loop
