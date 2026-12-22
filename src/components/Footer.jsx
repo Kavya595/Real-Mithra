@@ -129,8 +129,8 @@ export default function Footer({ onOpenFormModal }) {
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-brand-green-400 flex-shrink-0" />
-                <a href="mailto:realmithratownships@gmail.com" className="hover:text-brand-green-400 transition-colors">
-                  realmithratownships@gmail.com
+                <a href="mailto:realmithratownships1@gmail.com" className="hover:text-brand-green-400 transition-colors">
+                  realmithratownships1@gmail.com
                 </a>
               </div>
               <div className="flex items-center gap-2.5">

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realmithratownships.com/sitemap.xml
